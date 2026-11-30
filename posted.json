@@ -1,0 +1,18 @@
+[
+  {
+    "project_id": "P7dR8mSH",
+    "slug": "fabric-api",
+    "title": "Fabric API",
+    "description": "Lightweight and modular API providing common hooks and intercompatibility measures utilized by mods using the Fabric toolchain.",
+    "icon_url": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "pub_date": "Mon, 30 Nov 2026 12:51:51 +0000"
+  },
+  {
+    "project_id": "AANobbMI",
+    "slug": "sodium",
+    "title": "Sodium",
+    "description": "A high-performance rendering engine replacement for Minecraft, which greatly improves frame rates and reduces micro-stutter.",
+    "icon_url": "https://cdn.modrinth.com/data/AANobbMI/295862f4724dc3f78df3447ad6072b2dcd3ef0c9_96.webp",
+    "pub_date": "Mon, 30 Nov 2026 12:51:51 +0000"
+  }
+]

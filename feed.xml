@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>Minecraft Shaders &amp; Mods Hub</title>
+  <link>https://yuvi130.github.io</link>
+  <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
+  <item>
+  <title>Sodium - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/sodium.html</link>
+  <guid>https://yuvi130.github.io/packs/sodium.html</guid>
+  <pubDate>Mon, 30 Nov 2026 12:51:51 +0000</pubDate>
+  <description>A high-performance rendering engine replacement for Minecraft, which greatly improves frame rates and reduces micro-stutter.</description>
+  <enclosure url="https://cdn.modrinth.com/data/AANobbMI/295862f4724dc3f78df3447ad6072b2dcd3ef0c9_96.webp" type="image/png" length="10240" />
+</item>
+<item>
+  <title>Fabric API - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/fabric-api.html</link>
+  <guid>https://yuvi130.github.io/packs/fabric-api.html</guid>
+  <pubDate>Mon, 30 Nov 2026 12:51:51 +0000</pubDate>
+  <description>Lightweight and modular API providing common hooks and intercompatibility measures utilized by mods using the Fabric toolchain.</description>
+  <enclosure url="https://cdn.modrinth.com/data/P7dR8mSH/icon.png" type="image/png" length="10240" />
+</item>
+
+</channel>
+</rss>
