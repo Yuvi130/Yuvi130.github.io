@@ -5,6 +5,22 @@
   <link>https://yuvi130.github.io</link>
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   <item>
+  <title>FerriteCore - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/ferrite-core.html</link>
+  <guid>https://yuvi130.github.io/packs/ferrite-core.html</guid>
+  <pubDate>Tue, 01 Dec 2026 05:12:55 +0000</pubDate>
+  <description>Memory usage optimizations</description>
+  <enclosure url="https://cdn.modrinth.com/data/uXXizFIs/222a126f26f8f9ae1eb339f3b767677f18bff31f_96.webp" type="image/png" length="10240" />
+</item>
+<item>
+  <title>Cloth Config API - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/cloth-config.html</link>
+  <guid>https://yuvi130.github.io/packs/cloth-config.html</guid>
+  <pubDate>Tue, 01 Dec 2026 05:12:55 +0000</pubDate>
+  <description>Configuration Library for Minecraft Mods</description>
+  <enclosure url="https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp" type="image/png" length="10240" />
+</item>
+<item>
   <title>Entity Culling - Minecraft Pack Download</title>
   <link>https://yuvi130.github.io/packs/entityculling.html</link>
   <guid>https://yuvi130.github.io/packs/entityculling.html</guid>
