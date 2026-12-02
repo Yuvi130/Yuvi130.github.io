@@ -46,5 +46,21 @@
     "description": "Memory usage optimizations",
     "icon_url": "https://cdn.modrinth.com/data/uXXizFIs/222a126f26f8f9ae1eb339f3b767677f18bff31f_96.webp",
     "pub_date": "Tue, 01 Dec 2026 05:12:55 +0000"
+  },
+  {
+    "project_id": "mOgUt4GM",
+    "slug": "modmenu",
+    "title": "Mod Menu",
+    "description": "Adds a mod menu to view the list of mods you have installed.",
+    "icon_url": "https://cdn.modrinth.com/data/mOgUt4GM/5a20ed1450a0e1e79a1fe04e61bb4e5878bf1d20.png",
+    "pub_date": "Wed, 02 Dec 2026 02:36:33 +0000"
+  },
+  {
+    "project_id": "gvQqBUqZ",
+    "slug": "lithium",
+    "title": "Lithium",
+    "description": "No-compromises game logic optimization mod, useful for both single-player games and multi-player servers.",
+    "icon_url": "https://cdn.modrinth.com/data/gvQqBUqZ/bcc8686c13af0143adf4285d741256af824f70b7_96.webp",
+    "pub_date": "Wed, 02 Dec 2026 02:36:33 +0000"
   }
 ]
