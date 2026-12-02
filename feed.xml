@@ -6,6 +6,24 @@
   <atom:link href="https://yuvi130.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   <item>
+  <title>Euphoria Patches - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/euphoria-patches.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/euphoria-patches.html</guid>
+  <pubDate>Wed, 02 Dec 2026 18:01:34 +0000</pubDate>
+  <description>Euphoria Patches is an add-on for Complementary Shaders, extending it with more optional features and settings.</description>
+  <media:content url="https://cdn.modrinth.com/data/4H6sumDB/437130f3f10997f720ff0b788cb24cde3b3b8541.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/4H6sumDB/437130f3f10997f720ff0b788cb24cde3b3b8541.png" type="image/png" length="65536" />
+</item>
+<item>
+  <title>Cherished Worlds - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/cherished-worlds.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/cherished-worlds.html</guid>
+  <pubDate>Wed, 02 Dec 2026 18:01:34 +0000</pubDate>
+  <description>Favorite/pin/bookmark certain worlds, which will always be at the top of the list and cannot be deleted.</description>
+  <media:content url="https://cdn.modrinth.com/data/3azQ6p0W/images/813f6ec6a2187f450fe96df63e73ac379f22aabc.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/3azQ6p0W/images/813f6ec6a2187f450fe96df63e73ac379f22aabc.png" type="image/png" length="65536" />
+</item>
+<item>
   <title>BetterF3 - Minecraft Pack Download</title>
   <link>https://yuvi130.github.io/packs/betterf3.html</link>
   <guid isPermaLink="true">https://yuvi130.github.io/packs/betterf3.html</guid>

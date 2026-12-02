@@ -142,5 +142,25 @@
     "hd_img": "https://cdn.modrinth.com/data/8shC1gFX/icon.png",
     "mime": "image/png",
     "pub_date": "Wed, 02 Dec 2026 12:01:27 +0000"
+  },
+  {
+    "project_id": "3azQ6p0W",
+    "slug": "cherished-worlds",
+    "title": "Cherished Worlds",
+    "description": "Favorite/pin/bookmark certain worlds, which will always be at the top of the list and cannot be deleted.",
+    "icon_url": "https://cdn.modrinth.com/data/3azQ6p0W/14d3a7430f4e834fc0a86d228c6e17e5b9b33a0a.png",
+    "hd_img": "https://cdn.modrinth.com/data/3azQ6p0W/images/813f6ec6a2187f450fe96df63e73ac379f22aabc.png",
+    "mime": "image/png",
+    "pub_date": "Wed, 02 Dec 2026 18:01:34 +0000"
+  },
+  {
+    "project_id": "4H6sumDB",
+    "slug": "euphoria-patches",
+    "title": "Euphoria Patches",
+    "description": "Euphoria Patches is an add-on for Complementary Shaders, extending it with more optional features and settings.",
+    "icon_url": "https://cdn.modrinth.com/data/4H6sumDB/437130f3f10997f720ff0b788cb24cde3b3b8541.png",
+    "hd_img": "https://cdn.modrinth.com/data/4H6sumDB/437130f3f10997f720ff0b788cb24cde3b3b8541.png",
+    "mime": "image/png",
+    "pub_date": "Wed, 02 Dec 2026 18:01:34 +0000"
   }
 ]
