@@ -102,5 +102,25 @@
     "hd_img": "https://cdn.modrinth.com/data/qQyHxfxd/0a88ddeb37b96a2a9e514db545253012368fe924.png",
     "mime": "image/png",
     "pub_date": "Wed, 02 Dec 2026 03:19:23 +0000"
+  },
+  {
+    "project_id": "uLbm7CG6",
+    "slug": "language-reload",
+    "title": "Language Reload",
+    "description": "Reduces load times and adds fallbacks for languages",
+    "icon_url": "https://cdn.modrinth.com/data/uLbm7CG6/9cae8ec18cac3b1cc6ef1efa239f381d669264e6.png",
+    "hd_img": "https://cdn.modrinth.com/data/uLbm7CG6/9cae8ec18cac3b1cc6ef1efa239f381d669264e6.png",
+    "mime": "image/png",
+    "pub_date": "Wed, 02 Dec 2026 06:01:23 +0000"
+  },
+  {
+    "project_id": "rcTfTZr3",
+    "slug": "presence-footsteps",
+    "title": "Presence Footsteps",
+    "description": "..An Overly complicated Sound Mod...",
+    "icon_url": "https://cdn.modrinth.com/data/rcTfTZr3/c08dc581f0bf3b729f86e962fa800463af86e9a2_96.webp",
+    "hd_img": "https://cdn.modrinth.com/data/rcTfTZr3/images/76de1af1150df6e5adec16599c01c08ffe2b167f.jpeg",
+    "mime": "image/jpeg",
+    "pub_date": "Wed, 02 Dec 2026 06:01:23 +0000"
   }
 ]

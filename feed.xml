@@ -6,6 +6,24 @@
   <atom:link href="https://yuvi130.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   <item>
+  <title>Presence Footsteps - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/presence-footsteps.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/presence-footsteps.html</guid>
+  <pubDate>Wed, 02 Dec 2026 06:01:23 +0000</pubDate>
+  <description>..An Overly complicated Sound Mod...</description>
+  <media:content url="https://cdn.modrinth.com/data/rcTfTZr3/images/76de1af1150df6e5adec16599c01c08ffe2b167f.jpeg" medium="image" type="image/jpeg" />
+  <enclosure url="https://cdn.modrinth.com/data/rcTfTZr3/images/76de1af1150df6e5adec16599c01c08ffe2b167f.jpeg" type="image/jpeg" length="65536" />
+</item>
+<item>
+  <title>Language Reload - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/language-reload.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/language-reload.html</guid>
+  <pubDate>Wed, 02 Dec 2026 06:01:23 +0000</pubDate>
+  <description>Reduces load times and adds fallbacks for languages</description>
+  <media:content url="https://cdn.modrinth.com/data/uLbm7CG6/9cae8ec18cac3b1cc6ef1efa239f381d669264e6.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/uLbm7CG6/9cae8ec18cac3b1cc6ef1efa239f381d669264e6.png" type="image/png" length="65536" />
+</item>
+<item>
   <title>No Chat Reports - Minecraft Pack Download</title>
   <link>https://yuvi130.github.io/packs/no-chat-reports.html</link>
   <guid isPermaLink="true">https://yuvi130.github.io/packs/no-chat-reports.html</guid>
