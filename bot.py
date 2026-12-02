@@ -29,29 +29,47 @@ def save_posted(items):
 def shorten_gplink(target_url):
     if not GPLINKS_KEY:
         return target_url
-    try:
-        encoded = urllib.parse.quote(target_url, safe="")
-        api_url = f"https://gplinks.in/api?api={GPLINKS_KEY}&url={encoded}"
-        res = requests.get(api_url, timeout=15).json()
-        if res.get("status") == "success" and res.get("shortenedUrl"):
-            return res["shortenedUrl"]
-    except Exception as e:
-        print("GPLinks fallback:", e)
+    encoded = urllib.parse.quote(target_url, safe="")
+    endpoints = [
+        f"https://api.gplinks.com/api?api={GPLINKS_KEY}&url={encoded}",
+        f"https://gplinks.com/api?api={GPLINKS_KEY}&url={encoded}"
+    ]
+    for api_url in endpoints:
+        try:
+            res = requests.get(api_url, timeout=15).json()
+            if res.get("status") == "success" and res.get("shortenedUrl"):
+                return res["shortenedUrl"]
+        except Exception:
+            pass
     return target_url
 
 
+def get_valid_hd_image(item):
+    for candidate in [item.get("featured_gallery") or "", item.get("icon_url") or ""]:
+        clean = candidate.split("?")[0].lower()
+        if candidate.startswith("https://") and (clean.endswith(".png") or clean.endswith(".jpg") or clean.endswith(".jpeg")):
+            mime = "image/png" if clean.endswith(".png") else "image/jpeg"
+            return candidate, mime
+    return "", ""
+
+
 def fetch_new_packs(posted_ids, count=2):
-    url = "https://api.modrinth.com/v2/search?limit=50&index=downloads"
-    res = requests.get(url, headers=HEADERS, timeout=20).json()
-    hits = res.get("hits", [])
     selected = []
-    for item in hits:
-        pid = item.get("project_id")
-        icon = item.get("icon_url") or ""
-        if pid and pid not in posted_ids and icon.startswith("http"):
-            selected.append(item)
-            if len(selected) >= count:
-                break
+    for offset in range(0, 500, 50):
+        url = f"https://api.modrinth.com/v2/search?limit=50&offset={offset}&index=downloads"
+        res = requests.get(url, headers=HEADERS, timeout=20).json()
+        hits = res.get("hits", [])
+        if not hits:
+            break
+        for item in hits:
+            pid = item.get("project_id")
+            img_url, mime = get_valid_hd_image(item)
+            if pid and pid not in posted_ids and img_url and item.get("featured_gallery"):
+                item["_hd_img"] = img_url
+                item["_mime"] = mime
+                selected.append(item)
+                if len(selected) >= count:
+                    return selected
     return selected
 
 
@@ -59,7 +77,7 @@ def build_pack_page(item, short_url):
     slug = item["slug"]
     title = html.escape(item["title"])
     desc = html.escape(item.get("description", "Popular Minecraft Shader and Mod Pack."))
-    icon = html.escape(item["icon_url"])
+    img = html.escape(item["_hd_img"])
     ptype = html.escape(item.get("project_type", "mod").upper())
     downloads = f"{item.get('downloads', 0):,}"
     cats = ", ".join(item.get("categories", [])[:4]).title() or "Minecraft"
@@ -74,19 +92,18 @@ def build_pack_page(item, short_url):
 <style>
   body {{ font-family: system-ui, sans-serif; background: #0f172a; color: #f8fafc; margin: 0; padding: 20px; }}
   .card {{ max-width: 640px; margin: 20px auto; background: #1e293b; border-radius: 16px; padding: 24px; box-shadow: 0 10px 25px rgba(0,0,0,0.4); }}
-  .hero {{ width: 100%; max-height: 320px; object-fit: cover; border-radius: 12px; background: #0f172a; }}
+  .hero {{ width: 100%; max-height: 360px; object-fit: cover; border-radius: 12px; background: #0f172a; }}
   .badge {{ display: inline-block; background: #10b981; color: #06281e; font-weight: 700; padding: 4px 10px; border-radius: 6px; font-size: 12px; margin-top: 14px; }}
   h1 {{ margin: 10px 0; font-size: 24px; }}
   p {{ color: #cbd5e1; line-height: 1.6; }}
   .meta {{ font-size: 14px; color: #94a3b8; margin: 14px 0; }}
   .btn {{ display: block; text-align: center; background: #22c55e; color: #052e16; font-weight: 800; text-decoration: none; padding: 16px; border-radius: 12px; font-size: 18px; margin-top: 20px; }}
-  .btn:hover {{ background: #16a34a; }}
   .steps {{ background: #0f172a; padding: 14px; border-radius: 10px; margin-top: 20px; font-size: 14px; color: #cbd5e1; }}
 </style>
 </head>
 <body>
 <div class="card">
-  <img class="hero" src="{icon}" alt="{title}">
+  <img class="hero" src="{img}" alt="{title}">
   <span class="badge">MINECRAFT {ptype}</span>
   <h1>{title}</h1>
   <p>{desc}</p>
@@ -106,14 +123,24 @@ def build_pack_page(item, short_url):
 
 
 def rebuild_index_and_rss(posted_items):
-    recent = list(reversed(posted_items))[:30]
+    valid_items = []
+    for p in posted_items:
+        img = p.get("hd_img") or p.get("icon_url") or ""
+        clean = img.split("?")[0].lower()
+        if img.startswith("https://") and (clean.endswith(".png") or clean.endswith(".jpg") or clean.endswith(".jpeg")):
+            p["hd_img"] = img
+            p["mime"] = "image/png" if clean.endswith(".png") else "image/jpeg"
+            valid_items.append(p)
+
+    recent = list(reversed(valid_items))[:30]
     cards = ""
     rss_items = ""
 
     for p in recent:
         t = html.escape(p["title"])
         d = html.escape(p["description"])
-        img = html.escape(p["icon_url"])
+        img = html.escape(p["hd_img"])
+        mime = p["mime"]
         link = f"{SITE_URL}/packs/{p['slug']}.html"
         pub_date = p["pub_date"]
 
@@ -125,10 +152,11 @@ def rebuild_index_and_rss(posted_items):
         rss_items += f"""<item>
   <title>{t} - Minecraft Pack Download</title>
   <link>{link}</link>
-  <guid>{link}</guid>
+  <guid isPermaLink="true">{link}</guid>
   <pubDate>{pub_date}</pubDate>
   <description>{d}</description>
-  <enclosure url="{img}" type="image/png" length="10240" />
+  <media:content url="{img}" medium="image" type="{mime}" />
+  <enclosure url="{img}" type="{mime}" length="65536" />
 </item>\n"""
 
     index_html = f"""<!DOCTYPE html>
@@ -136,20 +164,20 @@ def rebuild_index_and_rss(posted_items):
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MC Shaders & Mods Hub</title>
+<title>MC Shaders &amp; Mods Hub</title>
 <style>
   body {{ font-family: system-ui, sans-serif; background: #0f172a; color: #f8fafc; margin: 0; padding: 20px; }}
   .wrap {{ max-width: 720px; margin: auto; }}
   h1 {{ text-align: center; color: #22c55e; }}
   .item {{ display: flex; gap: 14px; background: #1e293b; padding: 14px; border-radius: 12px; margin-bottom: 12px; text-decoration: none; color: inherit; align-items: center; }}
-  .item img {{ width: 72px; height: 72px; border-radius: 10px; object-fit: cover; background: #0f172a; }}
+  .item img {{ width: 84px; height: 64px; border-radius: 10px; object-fit: cover; background: #0f172a; }}
   .item h3 {{ margin: 0 0 6px 0; font-size: 17px; }}
   .item p {{ margin: 0; font-size: 13px; color: #94a3b8; }}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>Minecraft Shaders & Mods Hub</h1>
+  <h1>Minecraft Shaders &amp; Mods Hub</h1>
   {cards}
 </div>
 </body>
@@ -158,10 +186,11 @@ def rebuild_index_and_rss(posted_items):
         f.write(index_html)
 
     rss_xml = f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>Minecraft Shaders &amp; Mods Hub</title>
   <link>{SITE_URL}</link>
+  <atom:link href="{SITE_URL}/feed.xml" rel="self" type="application/rss+xml" />
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   {rss_items}
 </channel>
@@ -188,13 +217,15 @@ def main():
             "slug": item["slug"],
             "title": item["title"],
             "description": item.get("description", ""),
-            "icon_url": item["icon_url"],
+            "icon_url": item.get("icon_url", ""),
+            "hd_img": item["_hd_img"],
+            "mime": item["_mime"],
             "pub_date": now_rfc
         })
 
     save_posted(posted_items)
     rebuild_index_and_rss(posted_items)
-    print(f"Published {len(new_packs)} new pack pages.")
+    print(f"Published {len(new_packs)} new HD pack pages.")
 
 
 if __name__ == "__main__":
