@@ -122,5 +122,25 @@
     "hd_img": "https://cdn.modrinth.com/data/rcTfTZr3/images/76de1af1150df6e5adec16599c01c08ffe2b167f.jpeg",
     "mime": "image/jpeg",
     "pub_date": "Wed, 02 Dec 2026 06:01:23 +0000"
+  },
+  {
+    "project_id": "HXF82T3G",
+    "slug": "biomes-o-plenty",
+    "title": "Biomes O' Plenty",
+    "description": "Adds 50+ unique biomes to enhance your world, with new trees, flowers, and more!",
+    "icon_url": "https://cdn.modrinth.com/data/HXF82T3G/ffb870e12c325b795d54833f8f899126553ef06f.png",
+    "hd_img": "https://cdn.modrinth.com/data/HXF82T3G/ffb870e12c325b795d54833f8f899126553ef06f.png",
+    "mime": "image/png",
+    "pub_date": "Wed, 02 Dec 2026 12:01:27 +0000"
+  },
+  {
+    "project_id": "8shC1gFX",
+    "slug": "betterf3",
+    "title": "BetterF3",
+    "description": "BetterF3 is a mod that replaces Minecraft's original debug HUD with a highly customizable, more human-readable HUD.",
+    "icon_url": "https://cdn.modrinth.com/data/8shC1gFX/icon.png",
+    "hd_img": "https://cdn.modrinth.com/data/8shC1gFX/icon.png",
+    "mime": "image/png",
+    "pub_date": "Wed, 02 Dec 2026 12:01:27 +0000"
   }
 ]

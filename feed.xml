@@ -6,6 +6,24 @@
   <atom:link href="https://yuvi130.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   <item>
+  <title>BetterF3 - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/betterf3.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/betterf3.html</guid>
+  <pubDate>Wed, 02 Dec 2026 12:01:27 +0000</pubDate>
+  <description>BetterF3 is a mod that replaces Minecraft&#x27;s original debug HUD with a highly customizable, more human-readable HUD.</description>
+  <media:content url="https://cdn.modrinth.com/data/8shC1gFX/icon.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/8shC1gFX/icon.png" type="image/png" length="65536" />
+</item>
+<item>
+  <title>Biomes O&#x27; Plenty - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/biomes-o-plenty.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/biomes-o-plenty.html</guid>
+  <pubDate>Wed, 02 Dec 2026 12:01:27 +0000</pubDate>
+  <description>Adds 50+ unique biomes to enhance your world, with new trees, flowers, and more!</description>
+  <media:content url="https://cdn.modrinth.com/data/HXF82T3G/ffb870e12c325b795d54833f8f899126553ef06f.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/HXF82T3G/ffb870e12c325b795d54833f8f899126553ef06f.png" type="image/png" length="65536" />
+</item>
+<item>
   <title>Presence Footsteps - Minecraft Pack Download</title>
   <link>https://yuvi130.github.io/packs/presence-footsteps.html</link>
   <guid isPermaLink="true">https://yuvi130.github.io/packs/presence-footsteps.html</guid>
