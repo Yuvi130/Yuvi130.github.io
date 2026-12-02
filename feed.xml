@@ -6,6 +6,24 @@
   <atom:link href="https://yuvi130.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   <item>
+  <title>No Chat Reports - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/no-chat-reports.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/no-chat-reports.html</guid>
+  <pubDate>Wed, 02 Dec 2026 03:19:23 +0000</pubDate>
+  <description>Makes chat unreportable (where possible)</description>
+  <media:content url="https://cdn.modrinth.com/data/qQyHxfxd/0a88ddeb37b96a2a9e514db545253012368fe924.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/qQyHxfxd/0a88ddeb37b96a2a9e514db545253012368fe924.png" type="image/png" length="65536" />
+</item>
+<item>
+  <title>Simple Voice Chat - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/simple-voice-chat.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/simple-voice-chat.html</guid>
+  <pubDate>Wed, 02 Dec 2026 03:19:23 +0000</pubDate>
+  <description>A working voice chat in Minecraft!</description>
+  <media:content url="https://cdn.modrinth.com/data/9eGKb6K1/icon.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/9eGKb6K1/icon.png" type="image/png" length="65536" />
+</item>
+<item>
   <title>Just Enough Items (JEI) - Minecraft Pack Download</title>
   <link>https://yuvi130.github.io/packs/jei.html</link>
   <guid isPermaLink="true">https://yuvi130.github.io/packs/jei.html</guid>

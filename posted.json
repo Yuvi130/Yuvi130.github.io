@@ -82,5 +82,25 @@
     "hd_img": "https://cdn.modrinth.com/data/u6dRKJwZ/images/f281af132332942e0739d557d6608e9263273fbb.jpeg",
     "mime": "image/jpeg",
     "pub_date": "Wed, 02 Dec 2026 02:49:09 +0000"
+  },
+  {
+    "project_id": "9eGKb6K1",
+    "slug": "simple-voice-chat",
+    "title": "Simple Voice Chat",
+    "description": "A working voice chat in Minecraft!",
+    "icon_url": "https://cdn.modrinth.com/data/9eGKb6K1/icon.png",
+    "hd_img": "https://cdn.modrinth.com/data/9eGKb6K1/icon.png",
+    "mime": "image/png",
+    "pub_date": "Wed, 02 Dec 2026 03:19:23 +0000"
+  },
+  {
+    "project_id": "qQyHxfxd",
+    "slug": "no-chat-reports",
+    "title": "No Chat Reports",
+    "description": "Makes chat unreportable (where possible)",
+    "icon_url": "https://cdn.modrinth.com/data/qQyHxfxd/0a88ddeb37b96a2a9e514db545253012368fe924.png",
+    "hd_img": "https://cdn.modrinth.com/data/qQyHxfxd/0a88ddeb37b96a2a9e514db545253012368fe924.png",
+    "mime": "image/png",
+    "pub_date": "Wed, 02 Dec 2026 03:19:23 +0000"
   }
 ]
