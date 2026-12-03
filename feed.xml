@@ -6,6 +6,24 @@
   <atom:link href="https://yuvi130.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   <item>
+  <title>Paginated Advancements &amp; Custom Frames - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/paginatedadvancements.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/paginatedadvancements.html</guid>
+  <pubDate>Thu, 03 Dec 2026 08:00:54 +0000</pubDate>
+  <description>Better advancements screen</description>
+  <media:content url="https://cdn.modrinth.com/data/pJogNFap/images/2c85290195a2d4315a7a3d758c5198bf437f3060.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/pJogNFap/images/2c85290195a2d4315a7a3d758c5198bf437f3060.png" type="image/png" length="65536" />
+</item>
+<item>
+  <title>Comforts - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/comforts.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/comforts.html</guid>
+  <pubDate>Thu, 03 Dec 2026 08:00:54 +0000</pubDate>
+  <description>Adds sleeping bags and hammocks for, respectively, portability and turning day to night, without setting new spawns. Comes in 16 different colors!</description>
+  <media:content url="https://cdn.modrinth.com/data/SaCpeal4/ed4840f0c9a30e04ad88413bd82cd762dd6ec95d.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/SaCpeal4/ed4840f0c9a30e04ad88413bd82cd762dd6ec95d.png" type="image/png" length="65536" />
+</item>
+<item>
   <title>Let Me Despawn - Minecraft Pack Download</title>
   <link>https://yuvi130.github.io/packs/lmd.html</link>
   <guid isPermaLink="true">https://yuvi130.github.io/packs/lmd.html</guid>

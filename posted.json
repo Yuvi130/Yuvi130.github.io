@@ -202,5 +202,25 @@
     "hd_img": "https://cdn.modrinth.com/data/vE2FN5qn/2609f745e46bd92e57a67e1da07319eb2154c6f7.png",
     "mime": "image/png",
     "pub_date": "Thu, 03 Dec 2026 06:01:25 +0000"
+  },
+  {
+    "project_id": "SaCpeal4",
+    "slug": "comforts",
+    "title": "Comforts",
+    "description": "Adds sleeping bags and hammocks for, respectively, portability and turning day to night, without setting new spawns. Comes in 16 different colors!",
+    "icon_url": "https://cdn.modrinth.com/data/SaCpeal4/ed4840f0c9a30e04ad88413bd82cd762dd6ec95d.png",
+    "hd_img": "https://cdn.modrinth.com/data/SaCpeal4/ed4840f0c9a30e04ad88413bd82cd762dd6ec95d.png",
+    "mime": "image/png",
+    "pub_date": "Thu, 03 Dec 2026 08:00:54 +0000"
+  },
+  {
+    "project_id": "pJogNFap",
+    "slug": "paginatedadvancements",
+    "title": "Paginated Advancements & Custom Frames",
+    "description": "Better advancements screen",
+    "icon_url": "https://cdn.modrinth.com/data/pJogNFap/icon.png",
+    "hd_img": "https://cdn.modrinth.com/data/pJogNFap/images/2c85290195a2d4315a7a3d758c5198bf437f3060.png",
+    "mime": "image/png",
+    "pub_date": "Thu, 03 Dec 2026 08:00:54 +0000"
   }
 ]
