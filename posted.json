@@ -182,5 +182,25 @@
     "hd_img": "https://cdn.modrinth.com/data/tagwiZkJ/ed244c5829bde539763c7fffb55cb3194a349d66.png",
     "mime": "image/png",
     "pub_date": "Thu, 03 Dec 2026 00:01:35 +0000"
+  },
+  {
+    "project_id": "nPZr02ET",
+    "slug": "netherportalfix",
+    "title": "NetherPortalFix",
+    "description": "Ensures correct destinations when traveling back and forth through Nether Portals in Multiplayer.",
+    "icon_url": "https://cdn.modrinth.com/data/nPZr02ET/1496de70af297897258b7520aafc0886fa0ad918_96.webp",
+    "hd_img": "https://cdn.modrinth.com/data/nPZr02ET/images/c426c57bf8eacba97529f81048100584075ca1a5.png",
+    "mime": "image/png",
+    "pub_date": "Thu, 03 Dec 2026 06:01:25 +0000"
+  },
+  {
+    "project_id": "vE2FN5qn",
+    "slug": "lmd",
+    "title": "Let Me Despawn",
+    "description": "Improves performance by tweaking mob despawn rules. Say bye to pesky unintentional persistent mobs.",
+    "icon_url": "https://cdn.modrinth.com/data/vE2FN5qn/2609f745e46bd92e57a67e1da07319eb2154c6f7.png",
+    "hd_img": "https://cdn.modrinth.com/data/vE2FN5qn/2609f745e46bd92e57a67e1da07319eb2154c6f7.png",
+    "mime": "image/png",
+    "pub_date": "Thu, 03 Dec 2026 06:01:25 +0000"
   }
 ]

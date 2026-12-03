@@ -6,6 +6,24 @@
   <atom:link href="https://yuvi130.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   <item>
+  <title>Let Me Despawn - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/lmd.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/lmd.html</guid>
+  <pubDate>Thu, 03 Dec 2026 06:01:25 +0000</pubDate>
+  <description>Improves performance by tweaking mob despawn rules. Say bye to pesky unintentional persistent mobs.</description>
+  <media:content url="https://cdn.modrinth.com/data/vE2FN5qn/2609f745e46bd92e57a67e1da07319eb2154c6f7.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/vE2FN5qn/2609f745e46bd92e57a67e1da07319eb2154c6f7.png" type="image/png" length="65536" />
+</item>
+<item>
+  <title>NetherPortalFix - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/netherportalfix.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/netherportalfix.html</guid>
+  <pubDate>Thu, 03 Dec 2026 06:01:25 +0000</pubDate>
+  <description>Ensures correct destinations when traveling back and forth through Nether Portals in Multiplayer.</description>
+  <media:content url="https://cdn.modrinth.com/data/nPZr02ET/images/c426c57bf8eacba97529f81048100584075ca1a5.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/nPZr02ET/images/c426c57bf8eacba97529f81048100584075ca1a5.png" type="image/png" length="65536" />
+</item>
+<item>
   <title>Polymorph - Minecraft Pack Download</title>
   <link>https://yuvi130.github.io/packs/polymorph.html</link>
   <guid isPermaLink="true">https://yuvi130.github.io/packs/polymorph.html</guid>
