@@ -6,6 +6,24 @@
   <atom:link href="https://yuvi130.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   <item>
+  <title>Chat Reporting Helper - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/chat-reporting-helper.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/chat-reporting-helper.html</guid>
+  <pubDate>Thu, 03 Dec 2026 12:01:32 +0000</pubDate>
+  <description>Adjusts game phrases to explain the player reporting functionality in a clearer way.</description>
+  <media:content url="https://cdn.modrinth.com/data/tN4E9NfV/images/5eb8b8469192851bc4c2095f455f527cb413c12a.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/tN4E9NfV/images/5eb8b8469192851bc4c2095f455f527cb413c12a.png" type="image/png" length="65536" />
+</item>
+<item>
+  <title>VeinMiner Enchantment - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/veinminer-enchantment.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/veinminer-enchantment.html</guid>
+  <pubDate>Thu, 03 Dec 2026 12:01:32 +0000</pubDate>
+  <description>Veinminer Addon - Adds vineminer enchantment to enchanting tables. Only tools with the enchantment can veinmine</description>
+  <media:content url="https://cdn.modrinth.com/data/4sP0LXxp/1e37ba60062cf9455fc75d61c653a75d11825783.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/4sP0LXxp/1e37ba60062cf9455fc75d61c653a75d11825783.png" type="image/png" length="65536" />
+</item>
+<item>
   <title>Paginated Advancements &amp; Custom Frames - Minecraft Pack Download</title>
   <link>https://yuvi130.github.io/packs/paginatedadvancements.html</link>
   <guid isPermaLink="true">https://yuvi130.github.io/packs/paginatedadvancements.html</guid>

@@ -222,5 +222,25 @@
     "hd_img": "https://cdn.modrinth.com/data/pJogNFap/images/2c85290195a2d4315a7a3d758c5198bf437f3060.png",
     "mime": "image/png",
     "pub_date": "Thu, 03 Dec 2026 08:00:54 +0000"
+  },
+  {
+    "project_id": "4sP0LXxp",
+    "slug": "veinminer-enchantment",
+    "title": "VeinMiner Enchantment",
+    "description": "Veinminer Addon - Adds vineminer enchantment to enchanting tables. Only tools with the enchantment can veinmine",
+    "icon_url": "https://cdn.modrinth.com/data/4sP0LXxp/1e37ba60062cf9455fc75d61c653a75d11825783.png",
+    "hd_img": "https://cdn.modrinth.com/data/4sP0LXxp/1e37ba60062cf9455fc75d61c653a75d11825783.png",
+    "mime": "image/png",
+    "pub_date": "Thu, 03 Dec 2026 12:01:32 +0000"
+  },
+  {
+    "project_id": "tN4E9NfV",
+    "slug": "chat-reporting-helper",
+    "title": "Chat Reporting Helper",
+    "description": "Adjusts game phrases to explain the player reporting functionality in a clearer way.",
+    "icon_url": "https://cdn.modrinth.com/data/tN4E9NfV/bfc2171527ac0d61843ec88ca9793dd0cb6fbd13_96.webp",
+    "hd_img": "https://cdn.modrinth.com/data/tN4E9NfV/images/5eb8b8469192851bc4c2095f455f527cb413c12a.png",
+    "mime": "image/png",
+    "pub_date": "Thu, 03 Dec 2026 12:01:32 +0000"
   }
 ]
