@@ -162,5 +162,25 @@
     "hd_img": "https://cdn.modrinth.com/data/4H6sumDB/437130f3f10997f720ff0b788cb24cde3b3b8541.png",
     "mime": "image/png",
     "pub_date": "Wed, 02 Dec 2026 18:01:34 +0000"
+  },
+  {
+    "project_id": "pJmCFF0p",
+    "slug": "handcrafted",
+    "title": "Handcrafted",
+    "description": "Make your house a home!",
+    "icon_url": "https://cdn.modrinth.com/data/pJmCFF0p/e89faefc522d601db2a5fd70136f37ef7ce18569.png",
+    "hd_img": "https://cdn.modrinth.com/data/pJmCFF0p/e89faefc522d601db2a5fd70136f37ef7ce18569.png",
+    "mime": "image/png",
+    "pub_date": "Thu, 03 Dec 2026 00:01:35 +0000"
+  },
+  {
+    "project_id": "tagwiZkJ",
+    "slug": "polymorph",
+    "title": "Polymorph",
+    "description": "No more recipe conflicts! Adds an option to choose the crafting result if more than one is available.",
+    "icon_url": "https://cdn.modrinth.com/data/tagwiZkJ/ed244c5829bde539763c7fffb55cb3194a349d66.png",
+    "hd_img": "https://cdn.modrinth.com/data/tagwiZkJ/ed244c5829bde539763c7fffb55cb3194a349d66.png",
+    "mime": "image/png",
+    "pub_date": "Thu, 03 Dec 2026 00:01:35 +0000"
   }
 ]

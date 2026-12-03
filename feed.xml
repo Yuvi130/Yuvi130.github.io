@@ -6,6 +6,24 @@
   <atom:link href="https://yuvi130.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   <item>
+  <title>Polymorph - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/polymorph.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/polymorph.html</guid>
+  <pubDate>Thu, 03 Dec 2026 00:01:35 +0000</pubDate>
+  <description>No more recipe conflicts! Adds an option to choose the crafting result if more than one is available.</description>
+  <media:content url="https://cdn.modrinth.com/data/tagwiZkJ/ed244c5829bde539763c7fffb55cb3194a349d66.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/tagwiZkJ/ed244c5829bde539763c7fffb55cb3194a349d66.png" type="image/png" length="65536" />
+</item>
+<item>
+  <title>Handcrafted - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/handcrafted.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/handcrafted.html</guid>
+  <pubDate>Thu, 03 Dec 2026 00:01:35 +0000</pubDate>
+  <description>Make your house a home!</description>
+  <media:content url="https://cdn.modrinth.com/data/pJmCFF0p/e89faefc522d601db2a5fd70136f37ef7ce18569.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/pJmCFF0p/e89faefc522d601db2a5fd70136f37ef7ce18569.png" type="image/png" length="65536" />
+</item>
+<item>
   <title>Euphoria Patches - Minecraft Pack Download</title>
   <link>https://yuvi130.github.io/packs/euphoria-patches.html</link>
   <guid isPermaLink="true">https://yuvi130.github.io/packs/euphoria-patches.html</guid>
