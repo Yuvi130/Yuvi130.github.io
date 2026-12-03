@@ -6,6 +6,24 @@
   <atom:link href="https://yuvi130.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   <item>
+  <title>TCDCommons API - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/tcdcommons.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/tcdcommons.html</guid>
+  <pubDate>Thu, 03 Dec 2026 18:01:31 +0000</pubDate>
+  <description>TheCSDev&#x27;s personal library mod for the Minecraft modding environment.</description>
+  <media:content url="https://cdn.modrinth.com/data/Eldc1g37/36f2c7c76a7fc63e827bc20657853b7f1d9e4060.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/Eldc1g37/36f2c7c76a7fc63e827bc20657853b7f1d9e4060.png" type="image/png" length="65536" />
+</item>
+<item>
+  <title>Low On Fire - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/low-on-fire.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/low-on-fire.html</guid>
+  <pubDate>Thu, 03 Dec 2026 18:01:31 +0000</pubDate>
+  <description>Low fire on your screen! Vanilla Friendly</description>
+  <media:content url="https://cdn.modrinth.com/data/RRxvWKNC/06a7e7691a6da41798c255108a8563d7ffea171d.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/RRxvWKNC/06a7e7691a6da41798c255108a8563d7ffea171d.png" type="image/png" length="65536" />
+</item>
+<item>
   <title>Chat Reporting Helper - Minecraft Pack Download</title>
   <link>https://yuvi130.github.io/packs/chat-reporting-helper.html</link>
   <guid isPermaLink="true">https://yuvi130.github.io/packs/chat-reporting-helper.html</guid>
