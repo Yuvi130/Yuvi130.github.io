@@ -322,5 +322,25 @@
     "hd_img": "https://cdn.modrinth.com/data/aaRl8GiW/36749d1d2d87d14d7f703b18e8726c7b78057abb.png",
     "mime": "image/png",
     "pub_date": "Fri, 04 Dec 2026 08:06:23 +0000"
+  },
+  {
+    "project_id": "BdKIyOLe",
+    "slug": "boat-item-view",
+    "title": "Boat Item View",
+    "description": "See your held items as you row your boat!",
+    "icon_url": "https://cdn.modrinth.com/data/BdKIyOLe/icon.png",
+    "hd_img": "https://cdn.modrinth.com/data/BdKIyOLe/icon.png",
+    "mime": "image/png",
+    "pub_date": "Fri, 04 Dec 2026 12:01:26 +0000"
+  },
+  {
+    "project_id": "N6n5dqoA",
+    "slug": "axiom",
+    "title": "Axiom",
+    "description": "The all-in-one tool for editing Minecraft Worlds.",
+    "icon_url": "https://cdn.modrinth.com/data/N6n5dqoA/dd175669d5ac228dc00453d13528ad26c1f056ac.png",
+    "hd_img": "https://cdn.modrinth.com/data/N6n5dqoA/dd175669d5ac228dc00453d13528ad26c1f056ac.png",
+    "mime": "image/png",
+    "pub_date": "Fri, 04 Dec 2026 12:01:26 +0000"
   }
 ]

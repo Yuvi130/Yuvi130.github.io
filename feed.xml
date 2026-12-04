@@ -6,6 +6,24 @@
   <atom:link href="https://yuvi130.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   <item>
+  <title>Axiom - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/axiom.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/axiom.html</guid>
+  <pubDate>Fri, 04 Dec 2026 12:01:26 +0000</pubDate>
+  <description>The all-in-one tool for editing Minecraft Worlds.</description>
+  <media:content url="https://cdn.modrinth.com/data/N6n5dqoA/dd175669d5ac228dc00453d13528ad26c1f056ac.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/N6n5dqoA/dd175669d5ac228dc00453d13528ad26c1f056ac.png" type="image/png" length="65536" />
+</item>
+<item>
+  <title>Boat Item View - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/boat-item-view.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/boat-item-view.html</guid>
+  <pubDate>Fri, 04 Dec 2026 12:01:26 +0000</pubDate>
+  <description>See your held items as you row your boat!</description>
+  <media:content url="https://cdn.modrinth.com/data/BdKIyOLe/icon.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/BdKIyOLe/icon.png" type="image/png" length="65536" />
+</item>
+<item>
   <title>Prickle - Minecraft Pack Download</title>
   <link>https://yuvi130.github.io/packs/prickle.html</link>
   <guid isPermaLink="true">https://yuvi130.github.io/packs/prickle.html</guid>
