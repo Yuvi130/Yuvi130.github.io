@@ -262,5 +262,25 @@
     "hd_img": "https://cdn.modrinth.com/data/Eldc1g37/36f2c7c76a7fc63e827bc20657853b7f1d9e4060.png",
     "mime": "image/png",
     "pub_date": "Thu, 03 Dec 2026 18:01:31 +0000"
+  },
+  {
+    "project_id": "86xjpqqS",
+    "slug": "yes-steve-model",
+    "title": "Yes Steve Model",
+    "description": "A mod that modifies the vanilla player model",
+    "icon_url": "https://cdn.modrinth.com/data/86xjpqqS/9f58c3977a8949f75300f065c9a63f34022c415a.jpeg",
+    "hd_img": "https://cdn.modrinth.com/data/86xjpqqS/9f58c3977a8949f75300f065c9a63f34022c415a.jpeg",
+    "mime": "image/jpeg",
+    "pub_date": "Fri, 04 Dec 2026 00:01:30 +0000"
+  },
+  {
+    "project_id": "yWSAtnfH",
+    "slug": "bisect-mod",
+    "title": "BisectHosting Server Integration Menu",
+    "description": "BisectHosting Server Ordering Menu",
+    "icon_url": "https://cdn.modrinth.com/data/yWSAtnfH/1441c2b75045151c4cf3f0b78511ead9fe4dae27_96.webp",
+    "hd_img": "https://cdn.modrinth.com/data/yWSAtnfH/images/ad8ca2261c4efa0dc7109be3bfe6b8f366ce0b3d.png",
+    "mime": "image/png",
+    "pub_date": "Fri, 04 Dec 2026 00:01:30 +0000"
   }
 ]
