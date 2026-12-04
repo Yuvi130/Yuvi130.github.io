@@ -6,6 +6,24 @@
   <atom:link href="https://yuvi130.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   <item>
+  <title>Prickle - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/prickle.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/prickle.html</guid>
+  <pubDate>Fri, 04 Dec 2026 08:06:23 +0000</pubDate>
+  <description>Prickle is a JSON based configuration file format brought to Minecraft.</description>
+  <media:content url="https://cdn.modrinth.com/data/aaRl8GiW/36749d1d2d87d14d7f703b18e8726c7b78057abb.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/aaRl8GiW/36749d1d2d87d14d7f703b18e8726c7b78057abb.png" type="image/png" length="65536" />
+</item>
+<item>
+  <title>Gamma Utils (Fullbright) - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/gamma-utils.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/gamma-utils.html</guid>
+  <pubDate>Fri, 04 Dec 2026 08:06:23 +0000</pubDate>
+  <description>Gamma / Brightness / Night Vision mod, making it easy to see in the dark. Basically Fullbright for Fabric and NeoForge.</description>
+  <media:content url="https://cdn.modrinth.com/data/wdLuzzEP/b6014c210bbedacf610f7d2dba55149dae9677c8.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/wdLuzzEP/b6014c210bbedacf610f7d2dba55149dae9677c8.png" type="image/png" length="65536" />
+</item>
+<item>
   <title>Repurposed Structures - Fabric - Minecraft Pack Download</title>
   <link>https://yuvi130.github.io/packs/repurposed-structures-fabric.html</link>
   <guid isPermaLink="true">https://yuvi130.github.io/packs/repurposed-structures-fabric.html</guid>
