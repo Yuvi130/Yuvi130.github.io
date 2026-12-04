@@ -6,6 +6,24 @@
   <atom:link href="https://yuvi130.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   <item>
+  <title>Make Bubbles Pop - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/make_bubbles_pop.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/make_bubbles_pop.html</guid>
+  <pubDate>Fri, 04 Dec 2026 18:01:25 +0000</pubDate>
+  <description>Client-side mod that makes bubble particles pop and lets them rise realistically to the water surface.</description>
+  <media:content url="https://cdn.modrinth.com/data/gPCdW0Wr/4616c50230e3e716f02127a0e74f250470a07e85.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/gPCdW0Wr/4616c50230e3e716f02127a0e74f250470a07e85.png" type="image/png" length="65536" />
+</item>
+<item>
+  <title>Fast Better Grass - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/fast-better-grass.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/fast-better-grass.html</guid>
+  <pubDate>Fri, 04 Dec 2026 18:01:25 +0000</pubDate>
+  <description>Makes grass and related blocks use the top texture on the sides. Works with other resource packs!</description>
+  <media:content url="https://cdn.modrinth.com/data/dspVZXKP/5de0774f423d220fcd4e635b91f2bdfcb8a2b910.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/dspVZXKP/5de0774f423d220fcd4e635b91f2bdfcb8a2b910.png" type="image/png" length="65536" />
+</item>
+<item>
   <title>Axiom - Minecraft Pack Download</title>
   <link>https://yuvi130.github.io/packs/axiom.html</link>
   <guid isPermaLink="true">https://yuvi130.github.io/packs/axiom.html</guid>
@@ -256,24 +274,6 @@
   <description>Mine the whole vein on mining a single ore/block. Make the tedious mining experience to something satisfying and fun! FTB Ultimine alternative</description>
   <media:content url="https://cdn.modrinth.com/data/OhduvhIc/images/5ed63b5c5bfffadc782bde4a140ec8674f2d49a4.png" medium="image" type="image/png" />
   <enclosure url="https://cdn.modrinth.com/data/OhduvhIc/images/5ed63b5c5bfffadc782bde4a140ec8674f2d49a4.png" type="image/png" length="65536" />
-</item>
-<item>
-  <title>Mod Menu - Minecraft Pack Download</title>
-  <link>https://yuvi130.github.io/packs/modmenu.html</link>
-  <guid isPermaLink="true">https://yuvi130.github.io/packs/modmenu.html</guid>
-  <pubDate>Wed, 02 Dec 2026 02:36:33 +0000</pubDate>
-  <description>Adds a mod menu to view the list of mods you have installed.</description>
-  <media:content url="https://cdn.modrinth.com/data/mOgUt4GM/5a20ed1450a0e1e79a1fe04e61bb4e5878bf1d20.png" medium="image" type="image/png" />
-  <enclosure url="https://cdn.modrinth.com/data/mOgUt4GM/5a20ed1450a0e1e79a1fe04e61bb4e5878bf1d20.png" type="image/png" length="65536" />
-</item>
-<item>
-  <title>Fabric API - Minecraft Pack Download</title>
-  <link>https://yuvi130.github.io/packs/fabric-api.html</link>
-  <guid isPermaLink="true">https://yuvi130.github.io/packs/fabric-api.html</guid>
-  <pubDate>Mon, 30 Nov 2026 12:51:51 +0000</pubDate>
-  <description>Lightweight and modular API providing common hooks and intercompatibility measures utilized by mods using the Fabric toolchain.</description>
-  <media:content url="https://cdn.modrinth.com/data/P7dR8mSH/icon.png" medium="image" type="image/png" />
-  <enclosure url="https://cdn.modrinth.com/data/P7dR8mSH/icon.png" type="image/png" length="65536" />
 </item>
 
 </channel>
