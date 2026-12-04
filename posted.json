@@ -282,5 +282,25 @@
     "hd_img": "https://cdn.modrinth.com/data/yWSAtnfH/images/ad8ca2261c4efa0dc7109be3bfe6b8f366ce0b3d.png",
     "mime": "image/png",
     "pub_date": "Fri, 04 Dec 2026 00:01:30 +0000"
+  },
+  {
+    "project_id": "jtmvUHXj",
+    "slug": "accessories",
+    "title": "Accessories",
+    "description": "An extendable and data-driven Accessory Mod for Minecraft",
+    "icon_url": "https://cdn.modrinth.com/data/jtmvUHXj/14fabf4859e845b0bd6659daf2375be3e88f59ec.png",
+    "hd_img": "https://cdn.modrinth.com/data/jtmvUHXj/14fabf4859e845b0bd6659daf2375be3e88f59ec.png",
+    "mime": "image/png",
+    "pub_date": "Fri, 04 Dec 2026 06:01:28 +0000"
+  },
+  {
+    "project_id": "muf0XoRe",
+    "slug": "repurposed-structures-fabric",
+    "title": "Repurposed Structures - Fabric",
+    "description": "Adds more variations of vanilla structures and features such as a Jungle Fortress!",
+    "icon_url": "https://cdn.modrinth.com/data/muf0XoRe/icon.png",
+    "hd_img": "https://cdn.modrinth.com/data/muf0XoRe/icon.png",
+    "mime": "image/png",
+    "pub_date": "Fri, 04 Dec 2026 06:01:28 +0000"
   }
 ]

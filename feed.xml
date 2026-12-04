@@ -6,6 +6,24 @@
   <atom:link href="https://yuvi130.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   <item>
+  <title>Repurposed Structures - Fabric - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/repurposed-structures-fabric.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/repurposed-structures-fabric.html</guid>
+  <pubDate>Fri, 04 Dec 2026 06:01:28 +0000</pubDate>
+  <description>Adds more variations of vanilla structures and features such as a Jungle Fortress!</description>
+  <media:content url="https://cdn.modrinth.com/data/muf0XoRe/icon.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/muf0XoRe/icon.png" type="image/png" length="65536" />
+</item>
+<item>
+  <title>Accessories - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/accessories.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/accessories.html</guid>
+  <pubDate>Fri, 04 Dec 2026 06:01:28 +0000</pubDate>
+  <description>An extendable and data-driven Accessory Mod for Minecraft</description>
+  <media:content url="https://cdn.modrinth.com/data/jtmvUHXj/14fabf4859e845b0bd6659daf2375be3e88f59ec.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/jtmvUHXj/14fabf4859e845b0bd6659daf2375be3e88f59ec.png" type="image/png" length="65536" />
+</item>
+<item>
   <title>BisectHosting Server Integration Menu - Minecraft Pack Download</title>
   <link>https://yuvi130.github.io/packs/bisect-mod.html</link>
   <guid isPermaLink="true">https://yuvi130.github.io/packs/bisect-mod.html</guid>
