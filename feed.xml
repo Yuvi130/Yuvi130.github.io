@@ -6,6 +6,24 @@
   <atom:link href="https://yuvi130.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   <item>
+  <title>Smooth Scrolling - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/smooth-scroll.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/smooth-scroll.html</guid>
+  <pubDate>Fri, 04 Dec 2026 21:05:36 +0000</pubDate>
+  <description>Customize the scrolling smoothness or speed in various places like chat, hotbar, creative screen...</description>
+  <media:content url="https://cdn.modrinth.com/data/CllP7wW0/6d787d5cd5fface4fe9a5f6ce0770576bca09132.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/CllP7wW0/6d787d5cd5fface4fe9a5f6ce0770576bca09132.png" type="image/png" length="65536" />
+</item>
+<item>
+  <title>Sophisticated Core (Unofficial Fabric port) - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/sophisticated-core-unofficial-fabric-port.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/sophisticated-core-unofficial-fabric-port.html</guid>
+  <pubDate>Fri, 04 Dec 2026 21:05:36 +0000</pubDate>
+  <description>This is the Unofficial Fabric version of Sophisticated Core</description>
+  <media:content url="https://cdn.modrinth.com/data/9jxwkYQL/images/1cdcf75010fe58c81e40085534750f2b7236d08a.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/9jxwkYQL/images/1cdcf75010fe58c81e40085534750f2b7236d08a.png" type="image/png" length="65536" />
+</item>
+<item>
   <title>Make Bubbles Pop - Minecraft Pack Download</title>
   <link>https://yuvi130.github.io/packs/make_bubbles_pop.html</link>
   <guid isPermaLink="true">https://yuvi130.github.io/packs/make_bubbles_pop.html</guid>
@@ -256,24 +274,6 @@
   <description>A working voice chat in Minecraft!</description>
   <media:content url="https://cdn.modrinth.com/data/9eGKb6K1/icon.png" medium="image" type="image/png" />
   <enclosure url="https://cdn.modrinth.com/data/9eGKb6K1/icon.png" type="image/png" length="65536" />
-</item>
-<item>
-  <title>Just Enough Items (JEI) - Minecraft Pack Download</title>
-  <link>https://yuvi130.github.io/packs/jei.html</link>
-  <guid isPermaLink="true">https://yuvi130.github.io/packs/jei.html</guid>
-  <pubDate>Wed, 02 Dec 2026 02:49:09 +0000</pubDate>
-  <description>View Items and Recipes</description>
-  <media:content url="https://cdn.modrinth.com/data/u6dRKJwZ/images/f281af132332942e0739d557d6608e9263273fbb.jpeg" medium="image" type="image/jpeg" />
-  <enclosure url="https://cdn.modrinth.com/data/u6dRKJwZ/images/f281af132332942e0739d557d6608e9263273fbb.jpeg" type="image/jpeg" length="65536" />
-</item>
-<item>
-  <title>VeinMiner - Minecraft Pack Download</title>
-  <link>https://yuvi130.github.io/packs/veinminer.html</link>
-  <guid isPermaLink="true">https://yuvi130.github.io/packs/veinminer.html</guid>
-  <pubDate>Wed, 02 Dec 2026 02:49:09 +0000</pubDate>
-  <description>Mine the whole vein on mining a single ore/block. Make the tedious mining experience to something satisfying and fun! FTB Ultimine alternative</description>
-  <media:content url="https://cdn.modrinth.com/data/OhduvhIc/images/5ed63b5c5bfffadc782bde4a140ec8674f2d49a4.png" medium="image" type="image/png" />
-  <enclosure url="https://cdn.modrinth.com/data/OhduvhIc/images/5ed63b5c5bfffadc782bde4a140ec8674f2d49a4.png" type="image/png" length="65536" />
 </item>
 
 </channel>

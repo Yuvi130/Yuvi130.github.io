@@ -362,5 +362,25 @@
     "hd_img": "https://cdn.modrinth.com/data/gPCdW0Wr/4616c50230e3e716f02127a0e74f250470a07e85.png",
     "mime": "image/png",
     "pub_date": "Fri, 04 Dec 2026 18:01:25 +0000"
+  },
+  {
+    "project_id": "9jxwkYQL",
+    "slug": "sophisticated-core-unofficial-fabric-port",
+    "title": "Sophisticated Core (Unofficial Fabric port)",
+    "description": "This is the Unofficial Fabric version of Sophisticated Core",
+    "icon_url": "https://cdn.modrinth.com/data/9jxwkYQL/1cdcf75010fe58c81e40085534750f2b7236d08a.png",
+    "hd_img": "https://cdn.modrinth.com/data/9jxwkYQL/images/1cdcf75010fe58c81e40085534750f2b7236d08a.png",
+    "mime": "image/png",
+    "pub_date": "Fri, 04 Dec 2026 21:05:36 +0000"
+  },
+  {
+    "project_id": "CllP7wW0",
+    "slug": "smooth-scroll",
+    "title": "Smooth Scrolling",
+    "description": "Customize the scrolling smoothness or speed in various places like chat, hotbar, creative screen...",
+    "icon_url": "https://cdn.modrinth.com/data/CllP7wW0/6d787d5cd5fface4fe9a5f6ce0770576bca09132.png",
+    "hd_img": "https://cdn.modrinth.com/data/CllP7wW0/6d787d5cd5fface4fe9a5f6ce0770576bca09132.png",
+    "mime": "image/png",
+    "pub_date": "Fri, 04 Dec 2026 21:05:36 +0000"
   }
 ]
