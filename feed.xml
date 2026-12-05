@@ -6,6 +6,24 @@
   <atom:link href="https://yuvi130.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   <item>
+  <title>Oh The Biomes We&#x27;ve Gone - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/oh-the-biomes-weve-gone.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/oh-the-biomes-weve-gone.html</guid>
+  <pubDate>Sat, 05 Dec 2026 00:01:29 +0000</pubDate>
+  <description>An astounding sequel to the original BYG mod for 1.20.1+ with over 50+ biomes ranging from the magical to the realistic and all breathtaking!</description>
+  <media:content url="https://cdn.modrinth.com/data/NTi7d3Xc/dd307fc5ac2b3da4f02104bfa0fe93f470108d82.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/NTi7d3Xc/dd307fc5ac2b3da4f02104bfa0fe93f470108d82.png" type="image/png" length="65536" />
+</item>
+<item>
+  <title>Respackopts - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/respackopts.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/respackopts.html</guid>
+  <pubDate>Sat, 05 Dec 2026 00:01:29 +0000</pubDate>
+  <description>Config menus for resource packs</description>
+  <media:content url="https://cdn.modrinth.com/data/TiF5QWZY/images/24a23536890bc913d01a08d741395898aed13bcf.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/TiF5QWZY/images/24a23536890bc913d01a08d741395898aed13bcf.png" type="image/png" length="65536" />
+</item>
+<item>
   <title>Smooth Scrolling - Minecraft Pack Download</title>
   <link>https://yuvi130.github.io/packs/smooth-scroll.html</link>
   <guid isPermaLink="true">https://yuvi130.github.io/packs/smooth-scroll.html</guid>
@@ -256,24 +274,6 @@
   <description>Reduces load times and adds fallbacks for languages</description>
   <media:content url="https://cdn.modrinth.com/data/uLbm7CG6/9cae8ec18cac3b1cc6ef1efa239f381d669264e6.png" medium="image" type="image/png" />
   <enclosure url="https://cdn.modrinth.com/data/uLbm7CG6/9cae8ec18cac3b1cc6ef1efa239f381d669264e6.png" type="image/png" length="65536" />
-</item>
-<item>
-  <title>No Chat Reports - Minecraft Pack Download</title>
-  <link>https://yuvi130.github.io/packs/no-chat-reports.html</link>
-  <guid isPermaLink="true">https://yuvi130.github.io/packs/no-chat-reports.html</guid>
-  <pubDate>Wed, 02 Dec 2026 03:19:23 +0000</pubDate>
-  <description>Makes chat unreportable (where possible)</description>
-  <media:content url="https://cdn.modrinth.com/data/qQyHxfxd/0a88ddeb37b96a2a9e514db545253012368fe924.png" medium="image" type="image/png" />
-  <enclosure url="https://cdn.modrinth.com/data/qQyHxfxd/0a88ddeb37b96a2a9e514db545253012368fe924.png" type="image/png" length="65536" />
-</item>
-<item>
-  <title>Simple Voice Chat - Minecraft Pack Download</title>
-  <link>https://yuvi130.github.io/packs/simple-voice-chat.html</link>
-  <guid isPermaLink="true">https://yuvi130.github.io/packs/simple-voice-chat.html</guid>
-  <pubDate>Wed, 02 Dec 2026 03:19:23 +0000</pubDate>
-  <description>A working voice chat in Minecraft!</description>
-  <media:content url="https://cdn.modrinth.com/data/9eGKb6K1/icon.png" medium="image" type="image/png" />
-  <enclosure url="https://cdn.modrinth.com/data/9eGKb6K1/icon.png" type="image/png" length="65536" />
 </item>
 
 </channel>

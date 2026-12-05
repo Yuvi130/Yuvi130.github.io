@@ -382,5 +382,25 @@
     "hd_img": "https://cdn.modrinth.com/data/CllP7wW0/6d787d5cd5fface4fe9a5f6ce0770576bca09132.png",
     "mime": "image/png",
     "pub_date": "Fri, 04 Dec 2026 21:05:36 +0000"
+  },
+  {
+    "project_id": "TiF5QWZY",
+    "slug": "respackopts",
+    "title": "Respackopts",
+    "description": "Config menus for resource packs",
+    "icon_url": "https://cdn.modrinth.com/data/TiF5QWZY/16b68a9cf4a526e0b03e77310c98040ac2e6225c_96.webp",
+    "hd_img": "https://cdn.modrinth.com/data/TiF5QWZY/images/24a23536890bc913d01a08d741395898aed13bcf.png",
+    "mime": "image/png",
+    "pub_date": "Sat, 05 Dec 2026 00:01:29 +0000"
+  },
+  {
+    "project_id": "NTi7d3Xc",
+    "slug": "oh-the-biomes-weve-gone",
+    "title": "Oh The Biomes We've Gone",
+    "description": "An astounding sequel to the original BYG mod for 1.20.1+ with over 50+ biomes ranging from the magical to the realistic and all breathtaking!",
+    "icon_url": "https://cdn.modrinth.com/data/NTi7d3Xc/dd307fc5ac2b3da4f02104bfa0fe93f470108d82.png",
+    "hd_img": "https://cdn.modrinth.com/data/NTi7d3Xc/dd307fc5ac2b3da4f02104bfa0fe93f470108d82.png",
+    "mime": "image/png",
+    "pub_date": "Sat, 05 Dec 2026 00:01:29 +0000"
   }
 ]
