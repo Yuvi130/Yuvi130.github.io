@@ -482,5 +482,25 @@
     "hd_img": "https://cdn.modrinth.com/data/wF189hn9/a790ea8edc940ba6fd6bb92f298a19e438904e4a.png",
     "mime": "image/png",
     "pub_date": "Sat, 05 Dec 2026 18:01:23 +0000"
+  },
+  {
+    "project_id": "OnlVIpq5",
+    "slug": "zfastnoise",
+    "title": "Fast Noise",
+    "description": "Vanilla Worldgen optimization mod",
+    "icon_url": "https://cdn.modrinth.com/data/OnlVIpq5/6f2393cd87c37ef685efb82aacc5b0c9fae0c28d.png",
+    "hd_img": "https://cdn.modrinth.com/data/OnlVIpq5/6f2393cd87c37ef685efb82aacc5b0c9fae0c28d.png",
+    "mime": "image/png",
+    "pub_date": "Sat, 05 Dec 2026 20:47:52 +0000"
+  },
+  {
+    "project_id": "gfiYlQU0",
+    "slug": "cobblemon-interface",
+    "title": "Cobblemon Interface",
+    "description": "Cobblemon inspired GUI Textures and Sounds",
+    "icon_url": "https://cdn.modrinth.com/data/gfiYlQU0/d3797ea2a31bc002182554d1e1957c3aa27aa877.png",
+    "hd_img": "https://cdn.modrinth.com/data/gfiYlQU0/d3797ea2a31bc002182554d1e1957c3aa27aa877.png",
+    "mime": "image/png",
+    "pub_date": "Sat, 05 Dec 2026 20:47:52 +0000"
   }
 ]

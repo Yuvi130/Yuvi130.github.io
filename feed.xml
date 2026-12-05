@@ -6,6 +6,24 @@
   <atom:link href="https://yuvi130.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   <item>
+  <title>Cobblemon Interface - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/cobblemon-interface.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/cobblemon-interface.html</guid>
+  <pubDate>Sat, 05 Dec 2026 20:47:52 +0000</pubDate>
+  <description>Cobblemon inspired GUI Textures and Sounds</description>
+  <media:content url="https://cdn.modrinth.com/data/gfiYlQU0/d3797ea2a31bc002182554d1e1957c3aa27aa877.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/gfiYlQU0/d3797ea2a31bc002182554d1e1957c3aa27aa877.png" type="image/png" length="65536" />
+</item>
+<item>
+  <title>Fast Noise - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/zfastnoise.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/zfastnoise.html</guid>
+  <pubDate>Sat, 05 Dec 2026 20:47:52 +0000</pubDate>
+  <description>Vanilla Worldgen optimization mod</description>
+  <media:content url="https://cdn.modrinth.com/data/OnlVIpq5/6f2393cd87c37ef685efb82aacc5b0c9fae0c28d.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/OnlVIpq5/6f2393cd87c37ef685efb82aacc5b0c9fae0c28d.png" type="image/png" length="65536" />
+</item>
+<item>
   <title>uku&#x27;s Armor HUD - Minecraft Pack Download</title>
   <link>https://yuvi130.github.io/packs/ukus-armor-hud.html</link>
   <guid isPermaLink="true">https://yuvi130.github.io/packs/ukus-armor-hud.html</guid>
@@ -256,24 +274,6 @@
   <description>Adds sleeping bags and hammocks for, respectively, portability and turning day to night, without setting new spawns. Comes in 16 different colors!</description>
   <media:content url="https://cdn.modrinth.com/data/SaCpeal4/ed4840f0c9a30e04ad88413bd82cd762dd6ec95d.png" medium="image" type="image/png" />
   <enclosure url="https://cdn.modrinth.com/data/SaCpeal4/ed4840f0c9a30e04ad88413bd82cd762dd6ec95d.png" type="image/png" length="65536" />
-</item>
-<item>
-  <title>Let Me Despawn - Minecraft Pack Download</title>
-  <link>https://yuvi130.github.io/packs/lmd.html</link>
-  <guid isPermaLink="true">https://yuvi130.github.io/packs/lmd.html</guid>
-  <pubDate>Thu, 03 Dec 2026 06:01:25 +0000</pubDate>
-  <description>Improves performance by tweaking mob despawn rules. Say bye to pesky unintentional persistent mobs.</description>
-  <media:content url="https://cdn.modrinth.com/data/vE2FN5qn/2609f745e46bd92e57a67e1da07319eb2154c6f7.png" medium="image" type="image/png" />
-  <enclosure url="https://cdn.modrinth.com/data/vE2FN5qn/2609f745e46bd92e57a67e1da07319eb2154c6f7.png" type="image/png" length="65536" />
-</item>
-<item>
-  <title>NetherPortalFix - Minecraft Pack Download</title>
-  <link>https://yuvi130.github.io/packs/netherportalfix.html</link>
-  <guid isPermaLink="true">https://yuvi130.github.io/packs/netherportalfix.html</guid>
-  <pubDate>Thu, 03 Dec 2026 06:01:25 +0000</pubDate>
-  <description>Ensures correct destinations when traveling back and forth through Nether Portals in Multiplayer.</description>
-  <media:content url="https://cdn.modrinth.com/data/nPZr02ET/images/c426c57bf8eacba97529f81048100584075ca1a5.png" medium="image" type="image/png" />
-  <enclosure url="https://cdn.modrinth.com/data/nPZr02ET/images/c426c57bf8eacba97529f81048100584075ca1a5.png" type="image/png" length="65536" />
 </item>
 
 </channel>
