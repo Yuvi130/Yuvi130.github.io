@@ -462,5 +462,25 @@
     "hd_img": "https://cdn.modrinth.com/data/bI8Nt3uA/ddfdb17c516e97c28941acb153bf0f051b7d02d5.png",
     "mime": "image/png",
     "pub_date": "Sat, 05 Dec 2026 12:01:26 +0000"
+  },
+  {
+    "project_id": "yfDziwn1",
+    "slug": "translations-for-sodium",
+    "title": "Translations for Sodium",
+    "description": "Unofficial translations for the Sodium Minecraft mod",
+    "icon_url": "https://cdn.modrinth.com/data/yfDziwn1/907581019df45903df237952ce8d10ac37134cb5_96.webp",
+    "hd_img": "https://cdn.modrinth.com/data/yfDziwn1/images/41175c3da02a8737e1a474e47ff172e96d550149.png",
+    "mime": "image/png",
+    "pub_date": "Sat, 05 Dec 2026 18:01:23 +0000"
+  },
+  {
+    "project_id": "wF189hn9",
+    "slug": "ukus-armor-hud",
+    "title": "uku's Armor HUD",
+    "description": "Minimalist vanilla-like widget to display your armor items and their durability. Forked by uku.",
+    "icon_url": "https://cdn.modrinth.com/data/wF189hn9/a790ea8edc940ba6fd6bb92f298a19e438904e4a.png",
+    "hd_img": "https://cdn.modrinth.com/data/wF189hn9/a790ea8edc940ba6fd6bb92f298a19e438904e4a.png",
+    "mime": "image/png",
+    "pub_date": "Sat, 05 Dec 2026 18:01:23 +0000"
   }
 ]
