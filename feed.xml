@@ -6,6 +6,24 @@
   <atom:link href="https://yuvi130.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   <item>
+  <title>Cobblemon PokeNav - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/cobblemon-pokenav.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/cobblemon-pokenav.html</guid>
+  <pubDate>Sat, 05 Dec 2026 12:01:26 +0000</pubDate>
+  <description>The CobbleNav mod is inspired by the item and related mechanics featured in the games Pokémon RSE and Pokémon ORAS</description>
+  <media:content url="https://cdn.modrinth.com/data/bI8Nt3uA/ddfdb17c516e97c28941acb153bf0f051b7d02d5.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/bI8Nt3uA/ddfdb17c516e97c28941acb153bf0f051b7d02d5.png" type="image/png" length="65536" />
+</item>
+<item>
+  <title>Cull Leaves - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/cull-leaves.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/cull-leaves.html</guid>
+  <pubDate>Sat, 05 Dec 2026 12:01:26 +0000</pubDate>
+  <description>Adds culling to leaf blocks, providing a huge performance boost over vanilla.</description>
+  <media:content url="https://cdn.modrinth.com/data/GNxdLCoP/icon.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/GNxdLCoP/icon.png" type="image/png" length="65536" />
+</item>
+<item>
   <title>Create: Copycats+ - Minecraft Pack Download</title>
   <link>https://yuvi130.github.io/packs/copycats.html</link>
   <guid isPermaLink="true">https://yuvi130.github.io/packs/copycats.html</guid>
@@ -256,24 +274,6 @@
   <description>Make your house a home!</description>
   <media:content url="https://cdn.modrinth.com/data/pJmCFF0p/e89faefc522d601db2a5fd70136f37ef7ce18569.png" medium="image" type="image/png" />
   <enclosure url="https://cdn.modrinth.com/data/pJmCFF0p/e89faefc522d601db2a5fd70136f37ef7ce18569.png" type="image/png" length="65536" />
-</item>
-<item>
-  <title>Euphoria Patches - Minecraft Pack Download</title>
-  <link>https://yuvi130.github.io/packs/euphoria-patches.html</link>
-  <guid isPermaLink="true">https://yuvi130.github.io/packs/euphoria-patches.html</guid>
-  <pubDate>Wed, 02 Dec 2026 18:01:34 +0000</pubDate>
-  <description>Euphoria Patches is an add-on for Complementary Shaders, extending it with more optional features and settings.</description>
-  <media:content url="https://cdn.modrinth.com/data/4H6sumDB/437130f3f10997f720ff0b788cb24cde3b3b8541.png" medium="image" type="image/png" />
-  <enclosure url="https://cdn.modrinth.com/data/4H6sumDB/437130f3f10997f720ff0b788cb24cde3b3b8541.png" type="image/png" length="65536" />
-</item>
-<item>
-  <title>Cherished Worlds - Minecraft Pack Download</title>
-  <link>https://yuvi130.github.io/packs/cherished-worlds.html</link>
-  <guid isPermaLink="true">https://yuvi130.github.io/packs/cherished-worlds.html</guid>
-  <pubDate>Wed, 02 Dec 2026 18:01:34 +0000</pubDate>
-  <description>Favorite/pin/bookmark certain worlds, which will always be at the top of the list and cannot be deleted.</description>
-  <media:content url="https://cdn.modrinth.com/data/3azQ6p0W/images/813f6ec6a2187f450fe96df63e73ac379f22aabc.png" medium="image" type="image/png" />
-  <enclosure url="https://cdn.modrinth.com/data/3azQ6p0W/images/813f6ec6a2187f450fe96df63e73ac379f22aabc.png" type="image/png" length="65536" />
 </item>
 
 </channel>

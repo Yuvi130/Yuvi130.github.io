@@ -442,5 +442,25 @@
     "hd_img": "https://cdn.modrinth.com/data/UT2M39wf/images/02d8da8b0947b7bc7f69697ffcfaef2439187804.png",
     "mime": "image/png",
     "pub_date": "Sat, 05 Dec 2026 08:13:51 +0000"
+  },
+  {
+    "project_id": "GNxdLCoP",
+    "slug": "cull-leaves",
+    "title": "Cull Leaves",
+    "description": "Adds culling to leaf blocks, providing a huge performance boost over vanilla.",
+    "icon_url": "https://cdn.modrinth.com/data/GNxdLCoP/icon.png",
+    "hd_img": "https://cdn.modrinth.com/data/GNxdLCoP/icon.png",
+    "mime": "image/png",
+    "pub_date": "Sat, 05 Dec 2026 12:01:26 +0000"
+  },
+  {
+    "project_id": "bI8Nt3uA",
+    "slug": "cobblemon-pokenav",
+    "title": "Cobblemon PokeNav",
+    "description": "The CobbleNav mod is inspired by the item and related mechanics featured in the games Pok\u00e9mon RSE and Pok\u00e9mon ORAS",
+    "icon_url": "https://cdn.modrinth.com/data/bI8Nt3uA/ddfdb17c516e97c28941acb153bf0f051b7d02d5.png",
+    "hd_img": "https://cdn.modrinth.com/data/bI8Nt3uA/ddfdb17c516e97c28941acb153bf0f051b7d02d5.png",
+    "mime": "image/png",
+    "pub_date": "Sat, 05 Dec 2026 12:01:26 +0000"
   }
 ]
