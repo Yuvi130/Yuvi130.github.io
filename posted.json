@@ -422,5 +422,25 @@
     "hd_img": "https://cdn.modrinth.com/data/5FFgwNNP/e7f9ee2e9d361623847853fe2ddce42f519ee64f.png",
     "mime": "image/png",
     "pub_date": "Sat, 05 Dec 2026 06:01:23 +0000"
+  },
+  {
+    "project_id": "U6GY0xp0",
+    "slug": "alexs-caves",
+    "title": "Alex's Caves",
+    "description": "Explore six new rare cave biomes hidden under the surface of the Overworld...",
+    "icon_url": "https://cdn.modrinth.com/data/U6GY0xp0/4165eef78a7efa0f5acda964dd094c08ee0e5680.png",
+    "hd_img": "https://cdn.modrinth.com/data/U6GY0xp0/4165eef78a7efa0f5acda964dd094c08ee0e5680.png",
+    "mime": "image/png",
+    "pub_date": "Sat, 05 Dec 2026 08:13:51 +0000"
+  },
+  {
+    "project_id": "UT2M39wf",
+    "slug": "copycats",
+    "title": "Create: Copycats+",
+    "description": "All the copycats you've ever wanted, combined into a single mod!",
+    "icon_url": "https://cdn.modrinth.com/data/UT2M39wf/17960b56556c644249686a22172eda0924f8bbe0_96.webp",
+    "hd_img": "https://cdn.modrinth.com/data/UT2M39wf/images/02d8da8b0947b7bc7f69697ffcfaef2439187804.png",
+    "mime": "image/png",
+    "pub_date": "Sat, 05 Dec 2026 08:13:51 +0000"
   }
 ]
