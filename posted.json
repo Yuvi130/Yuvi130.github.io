@@ -402,5 +402,25 @@
     "hd_img": "https://cdn.modrinth.com/data/NTi7d3Xc/dd307fc5ac2b3da4f02104bfa0fe93f470108d82.png",
     "mime": "image/png",
     "pub_date": "Sat, 05 Dec 2026 00:01:29 +0000"
+  },
+  {
+    "project_id": "kU1G12Nn",
+    "slug": "createaddition",
+    "title": "Create Crafts & Additions",
+    "description": "Create Crafts & Additions extends Create and acts as a bridge between electricity and kinetic energy",
+    "icon_url": "https://cdn.modrinth.com/data/kU1G12Nn/d8d1ec226747a800ba175f70ad00a80f37047cb6_96.webp",
+    "hd_img": "https://cdn.modrinth.com/data/kU1G12Nn/images/cf8302e146a4073891eb5355e1b11380a6a8098d.png",
+    "mime": "image/png",
+    "pub_date": "Sat, 05 Dec 2026 06:01:23 +0000"
+  },
+  {
+    "project_id": "5FFgwNNP",
+    "slug": "cobblemon-fabric",
+    "title": "Cobblemon Official Modpack [Fabric]",
+    "description": "The official modpack of the Cobblemon mod, for Fabric!",
+    "icon_url": "https://cdn.modrinth.com/data/5FFgwNNP/e7f9ee2e9d361623847853fe2ddce42f519ee64f.png",
+    "hd_img": "https://cdn.modrinth.com/data/5FFgwNNP/e7f9ee2e9d361623847853fe2ddce42f519ee64f.png",
+    "mime": "image/png",
+    "pub_date": "Sat, 05 Dec 2026 06:01:23 +0000"
   }
 ]
