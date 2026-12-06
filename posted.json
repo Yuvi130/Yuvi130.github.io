@@ -562,5 +562,25 @@
     "hd_img": "https://cdn.modrinth.com/data/KdJhOYVV/f79f9b4cc08644b14f4fdf81252deaaf7369d6a3.png",
     "mime": "image/png",
     "pub_date": "Sun, 06 Dec 2026 07:58:14 +0000"
+  },
+  {
+    "project_id": "oL18adaQ",
+    "slug": "new-glowing-ores",
+    "title": "New Glowing Ores",
+    "description": "Makes ores glow to make them more visible, and also adds connected outlines to them so you don't miss a single block. Mod support available",
+    "icon_url": "https://cdn.modrinth.com/data/oL18adaQ/2bb2608c4f8c4801cbbdd3c60673b3c2228c5027.png",
+    "hd_img": "https://cdn.modrinth.com/data/oL18adaQ/2bb2608c4f8c4801cbbdd3c60673b3c2228c5027.png",
+    "mime": "image/png",
+    "pub_date": "Sun, 06 Dec 2026 12:01:29 +0000"
+  },
+  {
+    "project_id": "lRwTUnD7",
+    "slug": "rctmod",
+    "title": "Radical Cobblemon Trainers",
+    "description": "Over 1500 unique and challenging trainers, from the Pokemon ROM hacks Radical Red (v3.02) and Unbound (v2.0.3.2) as well as the main series games Brilliant Diamond/Shining Pearl, that will spawn naturally in your world.",
+    "icon_url": "https://cdn.modrinth.com/data/lRwTUnD7/2dddc192eaa5c7200a0df0b316ef9c67b77ec0d4.png",
+    "hd_img": "https://cdn.modrinth.com/data/lRwTUnD7/2dddc192eaa5c7200a0df0b316ef9c67b77ec0d4.png",
+    "mime": "image/png",
+    "pub_date": "Sun, 06 Dec 2026 12:01:29 +0000"
   }
 ]

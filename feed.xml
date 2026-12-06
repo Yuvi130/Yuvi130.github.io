@@ -6,6 +6,24 @@
   <atom:link href="https://yuvi130.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   <item>
+  <title>Radical Cobblemon Trainers - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/rctmod.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/rctmod.html</guid>
+  <pubDate>Sun, 06 Dec 2026 12:01:29 +0000</pubDate>
+  <description>Over 1500 unique and challenging trainers, from the Pokemon ROM hacks Radical Red (v3.02) and Unbound (v2.0.3.2) as well as the main series games Brilliant Diamond/Shining Pearl, that will spawn naturally in your world.</description>
+  <media:content url="https://cdn.modrinth.com/data/lRwTUnD7/2dddc192eaa5c7200a0df0b316ef9c67b77ec0d4.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/lRwTUnD7/2dddc192eaa5c7200a0df0b316ef9c67b77ec0d4.png" type="image/png" length="65536" />
+</item>
+<item>
+  <title>New Glowing Ores - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/new-glowing-ores.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/new-glowing-ores.html</guid>
+  <pubDate>Sun, 06 Dec 2026 12:01:29 +0000</pubDate>
+  <description>Makes ores glow to make them more visible, and also adds connected outlines to them so you don&#x27;t miss a single block. Mod support available</description>
+  <media:content url="https://cdn.modrinth.com/data/oL18adaQ/2bb2608c4f8c4801cbbdd3c60673b3c2228c5027.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/oL18adaQ/2bb2608c4f8c4801cbbdd3c60673b3c2228c5027.png" type="image/png" length="65536" />
+</item>
+<item>
   <title>Philips Ruins - Minecraft Pack Download</title>
   <link>https://yuvi130.github.io/packs/philips-ruins.html</link>
   <guid isPermaLink="true">https://yuvi130.github.io/packs/philips-ruins.html</guid>
@@ -256,24 +274,6 @@
   <description>An extendable and data-driven Accessory Mod for Minecraft</description>
   <media:content url="https://cdn.modrinth.com/data/jtmvUHXj/14fabf4859e845b0bd6659daf2375be3e88f59ec.png" medium="image" type="image/png" />
   <enclosure url="https://cdn.modrinth.com/data/jtmvUHXj/14fabf4859e845b0bd6659daf2375be3e88f59ec.png" type="image/png" length="65536" />
-</item>
-<item>
-  <title>BisectHosting Server Integration Menu - Minecraft Pack Download</title>
-  <link>https://yuvi130.github.io/packs/bisect-mod.html</link>
-  <guid isPermaLink="true">https://yuvi130.github.io/packs/bisect-mod.html</guid>
-  <pubDate>Fri, 04 Dec 2026 00:01:30 +0000</pubDate>
-  <description>BisectHosting Server Ordering Menu</description>
-  <media:content url="https://cdn.modrinth.com/data/yWSAtnfH/images/ad8ca2261c4efa0dc7109be3bfe6b8f366ce0b3d.png" medium="image" type="image/png" />
-  <enclosure url="https://cdn.modrinth.com/data/yWSAtnfH/images/ad8ca2261c4efa0dc7109be3bfe6b8f366ce0b3d.png" type="image/png" length="65536" />
-</item>
-<item>
-  <title>Yes Steve Model - Minecraft Pack Download</title>
-  <link>https://yuvi130.github.io/packs/yes-steve-model.html</link>
-  <guid isPermaLink="true">https://yuvi130.github.io/packs/yes-steve-model.html</guid>
-  <pubDate>Fri, 04 Dec 2026 00:01:30 +0000</pubDate>
-  <description>A mod that modifies the vanilla player model</description>
-  <media:content url="https://cdn.modrinth.com/data/86xjpqqS/9f58c3977a8949f75300f065c9a63f34022c415a.jpeg" medium="image" type="image/jpeg" />
-  <enclosure url="https://cdn.modrinth.com/data/86xjpqqS/9f58c3977a8949f75300f065c9a63f34022c415a.jpeg" type="image/jpeg" length="65536" />
 </item>
 
 </channel>
