@@ -6,6 +6,24 @@
   <atom:link href="https://yuvi130.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   <item>
+  <title>Philips Ruins - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/philips-ruins.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/philips-ruins.html</guid>
+  <pubDate>Sun, 06 Dec 2026 07:58:14 +0000</pubDate>
+  <description>This mod adds ancient ruins to your Minecraft world</description>
+  <media:content url="https://cdn.modrinth.com/data/KdJhOYVV/f79f9b4cc08644b14f4fdf81252deaaf7369d6a3.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/KdJhOYVV/f79f9b4cc08644b14f4fdf81252deaaf7369d6a3.png" type="image/png" length="65536" />
+</item>
+<item>
+  <title>Mowzie&#x27;s Mobs - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/mowzies-mobs.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/mowzies-mobs.html</guid>
+  <pubDate>Sun, 06 Dec 2026 07:58:14 +0000</pubDate>
+  <description>Mowzie&#x27;s Mobs adds a variety of fictional creatures to Minecraft, priding itself in unique AI, rich atmosphere, and fluid animations. Prove your might against new bosses and enemies and claim their magical abilities as your own.</description>
+  <media:content url="https://cdn.modrinth.com/data/BFbX9xcm/9a003725e2cf1cbe4e42807d394b87710b5c3e4d.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/BFbX9xcm/9a003725e2cf1cbe4e42807d394b87710b5c3e4d.png" type="image/png" length="65536" />
+</item>
+<item>
   <title>Cobbreeding - Minecraft Pack Download</title>
   <link>https://yuvi130.github.io/packs/cobbreeding.html</link>
   <guid isPermaLink="true">https://yuvi130.github.io/packs/cobbreeding.html</guid>
@@ -256,24 +274,6 @@
   <description>A mod that modifies the vanilla player model</description>
   <media:content url="https://cdn.modrinth.com/data/86xjpqqS/9f58c3977a8949f75300f065c9a63f34022c415a.jpeg" medium="image" type="image/jpeg" />
   <enclosure url="https://cdn.modrinth.com/data/86xjpqqS/9f58c3977a8949f75300f065c9a63f34022c415a.jpeg" type="image/jpeg" length="65536" />
-</item>
-<item>
-  <title>TCDCommons API - Minecraft Pack Download</title>
-  <link>https://yuvi130.github.io/packs/tcdcommons.html</link>
-  <guid isPermaLink="true">https://yuvi130.github.io/packs/tcdcommons.html</guid>
-  <pubDate>Thu, 03 Dec 2026 18:01:31 +0000</pubDate>
-  <description>TheCSDev&#x27;s personal library mod for the Minecraft modding environment.</description>
-  <media:content url="https://cdn.modrinth.com/data/Eldc1g37/36f2c7c76a7fc63e827bc20657853b7f1d9e4060.png" medium="image" type="image/png" />
-  <enclosure url="https://cdn.modrinth.com/data/Eldc1g37/36f2c7c76a7fc63e827bc20657853b7f1d9e4060.png" type="image/png" length="65536" />
-</item>
-<item>
-  <title>Low On Fire - Minecraft Pack Download</title>
-  <link>https://yuvi130.github.io/packs/low-on-fire.html</link>
-  <guid isPermaLink="true">https://yuvi130.github.io/packs/low-on-fire.html</guid>
-  <pubDate>Thu, 03 Dec 2026 18:01:31 +0000</pubDate>
-  <description>Low fire on your screen! Vanilla Friendly</description>
-  <media:content url="https://cdn.modrinth.com/data/RRxvWKNC/06a7e7691a6da41798c255108a8563d7ffea171d.png" medium="image" type="image/png" />
-  <enclosure url="https://cdn.modrinth.com/data/RRxvWKNC/06a7e7691a6da41798c255108a8563d7ffea171d.png" type="image/png" length="65536" />
 </item>
 
 </channel>

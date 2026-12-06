@@ -542,5 +542,25 @@
     "hd_img": "https://cdn.modrinth.com/data/ItmVb4zY/ebc4d6da1c80aaa93ce20639056ded4c35fd0222.png",
     "mime": "image/png",
     "pub_date": "Sun, 06 Dec 2026 06:01:28 +0000"
+  },
+  {
+    "project_id": "BFbX9xcm",
+    "slug": "mowzies-mobs",
+    "title": "Mowzie's Mobs",
+    "description": "Mowzie's Mobs adds a variety of fictional creatures to Minecraft, priding itself in unique AI, rich atmosphere, and fluid animations. Prove your might against new bosses and enemies and claim their magical abilities as your own.",
+    "icon_url": "https://cdn.modrinth.com/data/BFbX9xcm/9a003725e2cf1cbe4e42807d394b87710b5c3e4d.png",
+    "hd_img": "https://cdn.modrinth.com/data/BFbX9xcm/9a003725e2cf1cbe4e42807d394b87710b5c3e4d.png",
+    "mime": "image/png",
+    "pub_date": "Sun, 06 Dec 2026 07:58:14 +0000"
+  },
+  {
+    "project_id": "KdJhOYVV",
+    "slug": "philips-ruins",
+    "title": "Philips Ruins",
+    "description": "This mod adds ancient ruins to your Minecraft world",
+    "icon_url": "https://cdn.modrinth.com/data/KdJhOYVV/f79f9b4cc08644b14f4fdf81252deaaf7369d6a3.png",
+    "hd_img": "https://cdn.modrinth.com/data/KdJhOYVV/f79f9b4cc08644b14f4fdf81252deaaf7369d6a3.png",
+    "mime": "image/png",
+    "pub_date": "Sun, 06 Dec 2026 07:58:14 +0000"
   }
 ]
