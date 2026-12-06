@@ -602,5 +602,25 @@
     "hd_img": "https://cdn.modrinth.com/data/Va3BanZa/cc0f6a4a8f279148d4e8b65212d67fe47000d6e7.png",
     "mime": "image/png",
     "pub_date": "Sun, 06 Dec 2026 18:01:21 +0000"
+  },
+  {
+    "project_id": "6SLU7tS5",
+    "slug": "default-dark-mode",
+    "title": "Default Dark Mode",
+    "description": "\ud83c\udf19 The Dark Mode Resource Pack for Minecraft: Java Edition",
+    "icon_url": "https://cdn.modrinth.com/data/6SLU7tS5/f90001e4ebed860e7ae913f34c85d745f516a89b.png",
+    "hd_img": "https://cdn.modrinth.com/data/6SLU7tS5/f90001e4ebed860e7ae913f34c85d745f516a89b.png",
+    "mime": "image/png",
+    "pub_date": "Sun, 06 Dec 2026 20:48:12 +0000"
+  },
+  {
+    "project_id": "rYlnn25U",
+    "slug": "adorabuild-structures",
+    "title": "AdoraBuild: Structures",
+    "description": "Adds over 100 new structures to enhance the world exploration",
+    "icon_url": "https://cdn.modrinth.com/data/rYlnn25U/e69ecf3ff425743c0c2422dd0e16ccf42c64daaa_96.webp",
+    "hd_img": "https://cdn.modrinth.com/data/rYlnn25U/images/2e0d9e7bb0f88f2ddfa2059702d9d248507a7660.jpeg",
+    "mime": "image/jpeg",
+    "pub_date": "Sun, 06 Dec 2026 20:48:12 +0000"
   }
 ]

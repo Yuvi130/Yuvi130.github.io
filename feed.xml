@@ -6,6 +6,24 @@
   <atom:link href="https://yuvi130.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   <item>
+  <title>AdoraBuild: Structures - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/adorabuild-structures.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/adorabuild-structures.html</guid>
+  <pubDate>Sun, 06 Dec 2026 20:48:12 +0000</pubDate>
+  <description>Adds over 100 new structures to enhance the world exploration</description>
+  <media:content url="https://cdn.modrinth.com/data/rYlnn25U/images/2e0d9e7bb0f88f2ddfa2059702d9d248507a7660.jpeg" medium="image" type="image/jpeg" />
+  <enclosure url="https://cdn.modrinth.com/data/rYlnn25U/images/2e0d9e7bb0f88f2ddfa2059702d9d248507a7660.jpeg" type="image/jpeg" length="65536" />
+</item>
+<item>
+  <title>Default Dark Mode - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/default-dark-mode.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/default-dark-mode.html</guid>
+  <pubDate>Sun, 06 Dec 2026 20:48:12 +0000</pubDate>
+  <description>🌙 The Dark Mode Resource Pack for Minecraft: Java Edition</description>
+  <media:content url="https://cdn.modrinth.com/data/6SLU7tS5/f90001e4ebed860e7ae913f34c85d745f516a89b.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/6SLU7tS5/f90001e4ebed860e7ae913f34c85d745f516a89b.png" type="image/png" length="65536" />
+</item>
+<item>
   <title>E19 - Cobblemon Minimap Icons - Minecraft Pack Download</title>
   <link>https://yuvi130.github.io/packs/e19_cobblemon_minimap_icons.html</link>
   <guid isPermaLink="true">https://yuvi130.github.io/packs/e19_cobblemon_minimap_icons.html</guid>
@@ -256,24 +274,6 @@
   <description>See your held items as you row your boat!</description>
   <media:content url="https://cdn.modrinth.com/data/BdKIyOLe/icon.png" medium="image" type="image/png" />
   <enclosure url="https://cdn.modrinth.com/data/BdKIyOLe/icon.png" type="image/png" length="65536" />
-</item>
-<item>
-  <title>Prickle - Minecraft Pack Download</title>
-  <link>https://yuvi130.github.io/packs/prickle.html</link>
-  <guid isPermaLink="true">https://yuvi130.github.io/packs/prickle.html</guid>
-  <pubDate>Fri, 04 Dec 2026 08:06:23 +0000</pubDate>
-  <description>Prickle is a JSON based configuration file format brought to Minecraft.</description>
-  <media:content url="https://cdn.modrinth.com/data/aaRl8GiW/36749d1d2d87d14d7f703b18e8726c7b78057abb.png" medium="image" type="image/png" />
-  <enclosure url="https://cdn.modrinth.com/data/aaRl8GiW/36749d1d2d87d14d7f703b18e8726c7b78057abb.png" type="image/png" length="65536" />
-</item>
-<item>
-  <title>Gamma Utils (Fullbright) - Minecraft Pack Download</title>
-  <link>https://yuvi130.github.io/packs/gamma-utils.html</link>
-  <guid isPermaLink="true">https://yuvi130.github.io/packs/gamma-utils.html</guid>
-  <pubDate>Fri, 04 Dec 2026 08:06:23 +0000</pubDate>
-  <description>Gamma / Brightness / Night Vision mod, making it easy to see in the dark. Basically Fullbright for Fabric and NeoForge.</description>
-  <media:content url="https://cdn.modrinth.com/data/wdLuzzEP/b6014c210bbedacf610f7d2dba55149dae9677c8.png" medium="image" type="image/png" />
-  <enclosure url="https://cdn.modrinth.com/data/wdLuzzEP/b6014c210bbedacf610f7d2dba55149dae9677c8.png" type="image/png" length="65536" />
 </item>
 
 </channel>
