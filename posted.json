@@ -522,5 +522,25 @@
     "hd_img": "https://cdn.modrinth.com/data/eA8SXqWL/df51606c81b979611259890f4a9bb68e4c45aeb9.png",
     "mime": "image/png",
     "pub_date": "Sun, 06 Dec 2026 00:01:25 +0000"
+  },
+  {
+    "project_id": "BWloQ9jK",
+    "slug": "stendhal",
+    "title": "Stendhal",
+    "description": "Stendhal is a client-side Fabric mod offering new and enhanced visual utilities for books, signs, anvil and the in-game chat.",
+    "icon_url": "https://cdn.modrinth.com/data/BWloQ9jK/488efc88a62495c841ef2dfc462cd1ae5025db94_96.webp",
+    "hd_img": "https://cdn.modrinth.com/data/BWloQ9jK/images/1f58dc405e3521ae7cf6c2a473a0a878a4447cb8.png",
+    "mime": "image/png",
+    "pub_date": "Sun, 06 Dec 2026 06:01:28 +0000"
+  },
+  {
+    "project_id": "ItmVb4zY",
+    "slug": "cobbreeding",
+    "title": "Cobbreeding",
+    "description": "A side-mod for Cobblemon to add Pok\u00e9mon breeding early.",
+    "icon_url": "https://cdn.modrinth.com/data/ItmVb4zY/ebc4d6da1c80aaa93ce20639056ded4c35fd0222.png",
+    "hd_img": "https://cdn.modrinth.com/data/ItmVb4zY/ebc4d6da1c80aaa93ce20639056ded4c35fd0222.png",
+    "mime": "image/png",
+    "pub_date": "Sun, 06 Dec 2026 06:01:28 +0000"
   }
 ]

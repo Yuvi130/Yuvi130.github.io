@@ -6,6 +6,24 @@
   <atom:link href="https://yuvi130.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   <item>
+  <title>Cobbreeding - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/cobbreeding.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/cobbreeding.html</guid>
+  <pubDate>Sun, 06 Dec 2026 06:01:28 +0000</pubDate>
+  <description>A side-mod for Cobblemon to add Pokémon breeding early.</description>
+  <media:content url="https://cdn.modrinth.com/data/ItmVb4zY/ebc4d6da1c80aaa93ce20639056ded4c35fd0222.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/ItmVb4zY/ebc4d6da1c80aaa93ce20639056ded4c35fd0222.png" type="image/png" length="65536" />
+</item>
+<item>
+  <title>Stendhal - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/stendhal.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/stendhal.html</guid>
+  <pubDate>Sun, 06 Dec 2026 06:01:28 +0000</pubDate>
+  <description>Stendhal is a client-side Fabric mod offering new and enhanced visual utilities for books, signs, anvil and the in-game chat.</description>
+  <media:content url="https://cdn.modrinth.com/data/BWloQ9jK/images/1f58dc405e3521ae7cf6c2a473a0a878a4447cb8.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/BWloQ9jK/images/1f58dc405e3521ae7cf6c2a473a0a878a4447cb8.png" type="image/png" length="65536" />
+</item>
+<item>
   <title>The Bumblezone - Fabric - Minecraft Pack Download</title>
   <link>https://yuvi130.github.io/packs/the-bumblezone-fabric.html</link>
   <guid isPermaLink="true">https://yuvi130.github.io/packs/the-bumblezone-fabric.html</guid>
@@ -256,24 +274,6 @@
   <description>Low fire on your screen! Vanilla Friendly</description>
   <media:content url="https://cdn.modrinth.com/data/RRxvWKNC/06a7e7691a6da41798c255108a8563d7ffea171d.png" medium="image" type="image/png" />
   <enclosure url="https://cdn.modrinth.com/data/RRxvWKNC/06a7e7691a6da41798c255108a8563d7ffea171d.png" type="image/png" length="65536" />
-</item>
-<item>
-  <title>Chat Reporting Helper - Minecraft Pack Download</title>
-  <link>https://yuvi130.github.io/packs/chat-reporting-helper.html</link>
-  <guid isPermaLink="true">https://yuvi130.github.io/packs/chat-reporting-helper.html</guid>
-  <pubDate>Thu, 03 Dec 2026 12:01:32 +0000</pubDate>
-  <description>Adjusts game phrases to explain the player reporting functionality in a clearer way.</description>
-  <media:content url="https://cdn.modrinth.com/data/tN4E9NfV/images/5eb8b8469192851bc4c2095f455f527cb413c12a.png" medium="image" type="image/png" />
-  <enclosure url="https://cdn.modrinth.com/data/tN4E9NfV/images/5eb8b8469192851bc4c2095f455f527cb413c12a.png" type="image/png" length="65536" />
-</item>
-<item>
-  <title>VeinMiner Enchantment - Minecraft Pack Download</title>
-  <link>https://yuvi130.github.io/packs/veinminer-enchantment.html</link>
-  <guid isPermaLink="true">https://yuvi130.github.io/packs/veinminer-enchantment.html</guid>
-  <pubDate>Thu, 03 Dec 2026 12:01:32 +0000</pubDate>
-  <description>Veinminer Addon - Adds vineminer enchantment to enchanting tables. Only tools with the enchantment can veinmine</description>
-  <media:content url="https://cdn.modrinth.com/data/4sP0LXxp/1e37ba60062cf9455fc75d61c653a75d11825783.png" medium="image" type="image/png" />
-  <enclosure url="https://cdn.modrinth.com/data/4sP0LXxp/1e37ba60062cf9455fc75d61c653a75d11825783.png" type="image/png" length="65536" />
 </item>
 
 </channel>
