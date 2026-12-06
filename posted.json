@@ -502,5 +502,25 @@
     "hd_img": "https://cdn.modrinth.com/data/gfiYlQU0/d3797ea2a31bc002182554d1e1957c3aa27aa877.png",
     "mime": "image/png",
     "pub_date": "Sat, 05 Dec 2026 20:47:52 +0000"
+  },
+  {
+    "project_id": "bRAPbNyF",
+    "slug": "vein-mining",
+    "title": "Vein Mining",
+    "description": "A lightweight, highly configurable Vein Mining enchantment for tools.",
+    "icon_url": "https://cdn.modrinth.com/data/bRAPbNyF/35aee97b92478e08c3fd96ceed2d16c4f8d036b3.png",
+    "hd_img": "https://cdn.modrinth.com/data/bRAPbNyF/35aee97b92478e08c3fd96ceed2d16c4f8d036b3.png",
+    "mime": "image/png",
+    "pub_date": "Sun, 06 Dec 2026 00:01:25 +0000"
+  },
+  {
+    "project_id": "eA8SXqWL",
+    "slug": "the-bumblezone-fabric",
+    "title": "The Bumblezone - Fabric",
+    "description": "An unBEElievable dimension full of bees that becomes REALLY angry if you take their honey!",
+    "icon_url": "https://cdn.modrinth.com/data/eA8SXqWL/df51606c81b979611259890f4a9bb68e4c45aeb9.png",
+    "hd_img": "https://cdn.modrinth.com/data/eA8SXqWL/df51606c81b979611259890f4a9bb68e4c45aeb9.png",
+    "mime": "image/png",
+    "pub_date": "Sun, 06 Dec 2026 00:01:25 +0000"
   }
 ]

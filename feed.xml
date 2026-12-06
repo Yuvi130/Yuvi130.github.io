@@ -6,6 +6,24 @@
   <atom:link href="https://yuvi130.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   <item>
+  <title>The Bumblezone - Fabric - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/the-bumblezone-fabric.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/the-bumblezone-fabric.html</guid>
+  <pubDate>Sun, 06 Dec 2026 00:01:25 +0000</pubDate>
+  <description>An unBEElievable dimension full of bees that becomes REALLY angry if you take their honey!</description>
+  <media:content url="https://cdn.modrinth.com/data/eA8SXqWL/df51606c81b979611259890f4a9bb68e4c45aeb9.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/eA8SXqWL/df51606c81b979611259890f4a9bb68e4c45aeb9.png" type="image/png" length="65536" />
+</item>
+<item>
+  <title>Vein Mining - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/vein-mining.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/vein-mining.html</guid>
+  <pubDate>Sun, 06 Dec 2026 00:01:25 +0000</pubDate>
+  <description>A lightweight, highly configurable Vein Mining enchantment for tools.</description>
+  <media:content url="https://cdn.modrinth.com/data/bRAPbNyF/35aee97b92478e08c3fd96ceed2d16c4f8d036b3.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/bRAPbNyF/35aee97b92478e08c3fd96ceed2d16c4f8d036b3.png" type="image/png" length="65536" />
+</item>
+<item>
   <title>Cobblemon Interface - Minecraft Pack Download</title>
   <link>https://yuvi130.github.io/packs/cobblemon-interface.html</link>
   <guid isPermaLink="true">https://yuvi130.github.io/packs/cobblemon-interface.html</guid>
@@ -256,24 +274,6 @@
   <description>Veinminer Addon - Adds vineminer enchantment to enchanting tables. Only tools with the enchantment can veinmine</description>
   <media:content url="https://cdn.modrinth.com/data/4sP0LXxp/1e37ba60062cf9455fc75d61c653a75d11825783.png" medium="image" type="image/png" />
   <enclosure url="https://cdn.modrinth.com/data/4sP0LXxp/1e37ba60062cf9455fc75d61c653a75d11825783.png" type="image/png" length="65536" />
-</item>
-<item>
-  <title>Paginated Advancements &amp; Custom Frames - Minecraft Pack Download</title>
-  <link>https://yuvi130.github.io/packs/paginatedadvancements.html</link>
-  <guid isPermaLink="true">https://yuvi130.github.io/packs/paginatedadvancements.html</guid>
-  <pubDate>Thu, 03 Dec 2026 08:00:54 +0000</pubDate>
-  <description>Better advancements screen</description>
-  <media:content url="https://cdn.modrinth.com/data/pJogNFap/images/2c85290195a2d4315a7a3d758c5198bf437f3060.png" medium="image" type="image/png" />
-  <enclosure url="https://cdn.modrinth.com/data/pJogNFap/images/2c85290195a2d4315a7a3d758c5198bf437f3060.png" type="image/png" length="65536" />
-</item>
-<item>
-  <title>Comforts - Minecraft Pack Download</title>
-  <link>https://yuvi130.github.io/packs/comforts.html</link>
-  <guid isPermaLink="true">https://yuvi130.github.io/packs/comforts.html</guid>
-  <pubDate>Thu, 03 Dec 2026 08:00:54 +0000</pubDate>
-  <description>Adds sleeping bags and hammocks for, respectively, portability and turning day to night, without setting new spawns. Comes in 16 different colors!</description>
-  <media:content url="https://cdn.modrinth.com/data/SaCpeal4/ed4840f0c9a30e04ad88413bd82cd762dd6ec95d.png" medium="image" type="image/png" />
-  <enclosure url="https://cdn.modrinth.com/data/SaCpeal4/ed4840f0c9a30e04ad88413bd82cd762dd6ec95d.png" type="image/png" length="65536" />
 </item>
 
 </channel>
