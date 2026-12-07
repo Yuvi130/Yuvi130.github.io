@@ -642,5 +642,25 @@
     "hd_img": "https://cdn.modrinth.com/data/5KWlJ2HC/c115bfd4eec5611b29ea9598689633490689e7e3.png",
     "mime": "image/png",
     "pub_date": "Mon, 07 Dec 2026 00:01:28 +0000"
+  },
+  {
+    "project_id": "x02cBj9Y",
+    "slug": "status-effect-bars",
+    "title": "Status Effect Bars",
+    "description": "Adds customizable bars to the status effects overlay to show the remaining duration of effects.",
+    "icon_url": "https://cdn.modrinth.com/data/x02cBj9Y/7ee93fac37512f4f04aa82f15deada7b2ca9269f.png",
+    "hd_img": "https://cdn.modrinth.com/data/x02cBj9Y/images/c98d161c7500da131ffae614e573d61fcb0c99b2.png",
+    "mime": "image/png",
+    "pub_date": "Mon, 07 Dec 2026 06:01:26 +0000"
+  },
+  {
+    "project_id": "sG4TqDb8",
+    "slug": "emi-ores",
+    "title": "EMI Ores",
+    "description": "Easily view ore generation information from inside EMI.",
+    "icon_url": "https://cdn.modrinth.com/data/sG4TqDb8/c5e85bcf5c2ac92ebffbd01f0e97c38fd9bc9743.png",
+    "hd_img": "https://cdn.modrinth.com/data/sG4TqDb8/images/3750923965bda8eacaf0978e137149bdcc8c073b.png",
+    "mime": "image/png",
+    "pub_date": "Mon, 07 Dec 2026 06:01:26 +0000"
   }
 ]

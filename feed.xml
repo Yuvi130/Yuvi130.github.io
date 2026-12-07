@@ -6,6 +6,24 @@
   <atom:link href="https://yuvi130.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   <item>
+  <title>EMI Ores - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/emi-ores.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/emi-ores.html</guid>
+  <pubDate>Mon, 07 Dec 2026 06:01:26 +0000</pubDate>
+  <description>Easily view ore generation information from inside EMI.</description>
+  <media:content url="https://cdn.modrinth.com/data/sG4TqDb8/images/3750923965bda8eacaf0978e137149bdcc8c073b.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/sG4TqDb8/images/3750923965bda8eacaf0978e137149bdcc8c073b.png" type="image/png" length="65536" />
+</item>
+<item>
+  <title>Status Effect Bars - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/status-effect-bars.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/status-effect-bars.html</guid>
+  <pubDate>Mon, 07 Dec 2026 06:01:26 +0000</pubDate>
+  <description>Adds customizable bars to the status effects overlay to show the remaining duration of effects.</description>
+  <media:content url="https://cdn.modrinth.com/data/x02cBj9Y/images/c98d161c7500da131ffae614e573d61fcb0c99b2.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/x02cBj9Y/images/c98d161c7500da131ffae614e573d61fcb0c99b2.png" type="image/png" length="65536" />
+</item>
+<item>
   <title>MoreCobblemonTweaks - Minecraft Pack Download</title>
   <link>https://yuvi130.github.io/packs/more-cobblemon-tweaks.html</link>
   <guid isPermaLink="true">https://yuvi130.github.io/packs/more-cobblemon-tweaks.html</guid>
@@ -256,24 +274,6 @@
   <description>This is the Unofficial Fabric version of Sophisticated Core</description>
   <media:content url="https://cdn.modrinth.com/data/9jxwkYQL/images/1cdcf75010fe58c81e40085534750f2b7236d08a.png" medium="image" type="image/png" />
   <enclosure url="https://cdn.modrinth.com/data/9jxwkYQL/images/1cdcf75010fe58c81e40085534750f2b7236d08a.png" type="image/png" length="65536" />
-</item>
-<item>
-  <title>Make Bubbles Pop - Minecraft Pack Download</title>
-  <link>https://yuvi130.github.io/packs/make_bubbles_pop.html</link>
-  <guid isPermaLink="true">https://yuvi130.github.io/packs/make_bubbles_pop.html</guid>
-  <pubDate>Fri, 04 Dec 2026 18:01:25 +0000</pubDate>
-  <description>Client-side mod that makes bubble particles pop and lets them rise realistically to the water surface.</description>
-  <media:content url="https://cdn.modrinth.com/data/gPCdW0Wr/4616c50230e3e716f02127a0e74f250470a07e85.png" medium="image" type="image/png" />
-  <enclosure url="https://cdn.modrinth.com/data/gPCdW0Wr/4616c50230e3e716f02127a0e74f250470a07e85.png" type="image/png" length="65536" />
-</item>
-<item>
-  <title>Fast Better Grass - Minecraft Pack Download</title>
-  <link>https://yuvi130.github.io/packs/fast-better-grass.html</link>
-  <guid isPermaLink="true">https://yuvi130.github.io/packs/fast-better-grass.html</guid>
-  <pubDate>Fri, 04 Dec 2026 18:01:25 +0000</pubDate>
-  <description>Makes grass and related blocks use the top texture on the sides. Works with other resource packs!</description>
-  <media:content url="https://cdn.modrinth.com/data/dspVZXKP/5de0774f423d220fcd4e635b91f2bdfcb8a2b910.png" medium="image" type="image/png" />
-  <enclosure url="https://cdn.modrinth.com/data/dspVZXKP/5de0774f423d220fcd4e635b91f2bdfcb8a2b910.png" type="image/png" length="65536" />
 </item>
 
 </channel>
