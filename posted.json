@@ -682,5 +682,25 @@
     "hd_img": "https://cdn.modrinth.com/data/NusMqsjF/images/48d4ad687afd0775e03b93683110fee097550d80.png",
     "mime": "image/png",
     "pub_date": "Mon, 07 Dec 2026 08:45:20 +0000"
+  },
+  {
+    "project_id": "7YjclEGc",
+    "slug": "dynamic-lights",
+    "title": "Dynamic Lights",
+    "description": "Supported entities and items such as torches, lanterns, or enchanted gear emit light! Server-side!",
+    "icon_url": "https://cdn.modrinth.com/data/7YjclEGc/0b491b5a8bfd478037f1392f1d3effc773758ef9.png",
+    "hd_img": "https://cdn.modrinth.com/data/7YjclEGc/0b491b5a8bfd478037f1392f1d3effc773758ef9.png",
+    "mime": "image/png",
+    "pub_date": "Mon, 07 Dec 2026 12:01:28 +0000"
+  },
+  {
+    "project_id": "BpwWFOVM",
+    "slug": "bountiful",
+    "title": "Bountiful",
+    "description": "Adds bounty boards, giving rewards for collecting different blocks and items.",
+    "icon_url": "https://cdn.modrinth.com/data/BpwWFOVM/icon.png",
+    "hd_img": "https://cdn.modrinth.com/data/BpwWFOVM/icon.png",
+    "mime": "image/png",
+    "pub_date": "Mon, 07 Dec 2026 12:01:28 +0000"
   }
 ]
