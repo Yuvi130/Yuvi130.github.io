@@ -662,5 +662,25 @@
     "hd_img": "https://cdn.modrinth.com/data/sG4TqDb8/images/3750923965bda8eacaf0978e137149bdcc8c073b.png",
     "mime": "image/png",
     "pub_date": "Mon, 07 Dec 2026 06:01:26 +0000"
+  },
+  {
+    "project_id": "GmjmRQ0A",
+    "slug": "slice-and-dice",
+    "title": "Create Slice & Dice",
+    "description": "Making automation for Farmers Delight more sensible",
+    "icon_url": "https://cdn.modrinth.com/data/GmjmRQ0A/d2d4a1a5cfc7f1ececf50dc977021c62654ccdc8_96.webp",
+    "hd_img": "https://cdn.modrinth.com/data/GmjmRQ0A/images/45f14b42e1cf36f1e2ffa4c78c4e7c4a1f16d01d.png",
+    "mime": "image/png",
+    "pub_date": "Mon, 07 Dec 2026 08:45:20 +0000"
+  },
+  {
+    "project_id": "NusMqsjF",
+    "slug": "stackdeobf",
+    "title": "StackDeobfuscator",
+    "description": "Remaps logged stacktraces to readable mappings",
+    "icon_url": "https://cdn.modrinth.com/data/NusMqsjF/71f0e30cca54c1191fb5fd3f61aeeda4a091d8fd.png",
+    "hd_img": "https://cdn.modrinth.com/data/NusMqsjF/images/48d4ad687afd0775e03b93683110fee097550d80.png",
+    "mime": "image/png",
+    "pub_date": "Mon, 07 Dec 2026 08:45:20 +0000"
   }
 ]

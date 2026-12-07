@@ -6,6 +6,24 @@
   <atom:link href="https://yuvi130.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   <item>
+  <title>StackDeobfuscator - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/stackdeobf.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/stackdeobf.html</guid>
+  <pubDate>Mon, 07 Dec 2026 08:45:20 +0000</pubDate>
+  <description>Remaps logged stacktraces to readable mappings</description>
+  <media:content url="https://cdn.modrinth.com/data/NusMqsjF/images/48d4ad687afd0775e03b93683110fee097550d80.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/NusMqsjF/images/48d4ad687afd0775e03b93683110fee097550d80.png" type="image/png" length="65536" />
+</item>
+<item>
+  <title>Create Slice &amp; Dice - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/slice-and-dice.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/slice-and-dice.html</guid>
+  <pubDate>Mon, 07 Dec 2026 08:45:20 +0000</pubDate>
+  <description>Making automation for Farmers Delight more sensible</description>
+  <media:content url="https://cdn.modrinth.com/data/GmjmRQ0A/images/45f14b42e1cf36f1e2ffa4c78c4e7c4a1f16d01d.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/GmjmRQ0A/images/45f14b42e1cf36f1e2ffa4c78c4e7c4a1f16d01d.png" type="image/png" length="65536" />
+</item>
+<item>
   <title>EMI Ores - Minecraft Pack Download</title>
   <link>https://yuvi130.github.io/packs/emi-ores.html</link>
   <guid isPermaLink="true">https://yuvi130.github.io/packs/emi-ores.html</guid>
@@ -256,24 +274,6 @@
   <description>Config menus for resource packs</description>
   <media:content url="https://cdn.modrinth.com/data/TiF5QWZY/images/24a23536890bc913d01a08d741395898aed13bcf.png" medium="image" type="image/png" />
   <enclosure url="https://cdn.modrinth.com/data/TiF5QWZY/images/24a23536890bc913d01a08d741395898aed13bcf.png" type="image/png" length="65536" />
-</item>
-<item>
-  <title>Smooth Scrolling - Minecraft Pack Download</title>
-  <link>https://yuvi130.github.io/packs/smooth-scroll.html</link>
-  <guid isPermaLink="true">https://yuvi130.github.io/packs/smooth-scroll.html</guid>
-  <pubDate>Fri, 04 Dec 2026 21:05:36 +0000</pubDate>
-  <description>Customize the scrolling smoothness or speed in various places like chat, hotbar, creative screen...</description>
-  <media:content url="https://cdn.modrinth.com/data/CllP7wW0/6d787d5cd5fface4fe9a5f6ce0770576bca09132.png" medium="image" type="image/png" />
-  <enclosure url="https://cdn.modrinth.com/data/CllP7wW0/6d787d5cd5fface4fe9a5f6ce0770576bca09132.png" type="image/png" length="65536" />
-</item>
-<item>
-  <title>Sophisticated Core (Unofficial Fabric port) - Minecraft Pack Download</title>
-  <link>https://yuvi130.github.io/packs/sophisticated-core-unofficial-fabric-port.html</link>
-  <guid isPermaLink="true">https://yuvi130.github.io/packs/sophisticated-core-unofficial-fabric-port.html</guid>
-  <pubDate>Fri, 04 Dec 2026 21:05:36 +0000</pubDate>
-  <description>This is the Unofficial Fabric version of Sophisticated Core</description>
-  <media:content url="https://cdn.modrinth.com/data/9jxwkYQL/images/1cdcf75010fe58c81e40085534750f2b7236d08a.png" medium="image" type="image/png" />
-  <enclosure url="https://cdn.modrinth.com/data/9jxwkYQL/images/1cdcf75010fe58c81e40085534750f2b7236d08a.png" type="image/png" length="65536" />
 </item>
 
 </channel>
