@@ -622,5 +622,25 @@
     "hd_img": "https://cdn.modrinth.com/data/rYlnn25U/images/2e0d9e7bb0f88f2ddfa2059702d9d248507a7660.jpeg",
     "mime": "image/jpeg",
     "pub_date": "Sun, 06 Dec 2026 20:48:12 +0000"
+  },
+  {
+    "project_id": "PEPVViac",
+    "slug": "advanced-loot-info",
+    "title": "Advanced Loot Info (ALI)",
+    "description": "EMI/JEI/REI plugin for displaying advanced information about loot tables and villager trades",
+    "icon_url": "https://cdn.modrinth.com/data/PEPVViac/648957952e7f97429620b82a122d9958d2ec3fb4.png",
+    "hd_img": "https://cdn.modrinth.com/data/PEPVViac/images/7bde0c7d5728dec2576f80aa6bd29d280a902db0.png",
+    "mime": "image/png",
+    "pub_date": "Mon, 07 Dec 2026 00:01:28 +0000"
+  },
+  {
+    "project_id": "5KWlJ2HC",
+    "slug": "more-cobblemon-tweaks",
+    "title": "MoreCobblemonTweaks",
+    "description": "A qol cobblemon client mod introducing various qol improvements!",
+    "icon_url": "https://cdn.modrinth.com/data/5KWlJ2HC/c115bfd4eec5611b29ea9598689633490689e7e3.png",
+    "hd_img": "https://cdn.modrinth.com/data/5KWlJ2HC/c115bfd4eec5611b29ea9598689633490689e7e3.png",
+    "mime": "image/png",
+    "pub_date": "Mon, 07 Dec 2026 00:01:28 +0000"
   }
 ]

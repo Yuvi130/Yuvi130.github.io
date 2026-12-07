@@ -6,6 +6,24 @@
   <atom:link href="https://yuvi130.github.io/feed.xml" rel="self" type="application/rss+xml" />
   <description>Latest trending Minecraft shaders, mods, and resource packs.</description>
   <item>
+  <title>MoreCobblemonTweaks - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/more-cobblemon-tweaks.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/more-cobblemon-tweaks.html</guid>
+  <pubDate>Mon, 07 Dec 2026 00:01:28 +0000</pubDate>
+  <description>A qol cobblemon client mod introducing various qol improvements!</description>
+  <media:content url="https://cdn.modrinth.com/data/5KWlJ2HC/c115bfd4eec5611b29ea9598689633490689e7e3.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/5KWlJ2HC/c115bfd4eec5611b29ea9598689633490689e7e3.png" type="image/png" length="65536" />
+</item>
+<item>
+  <title>Advanced Loot Info (ALI) - Minecraft Pack Download</title>
+  <link>https://yuvi130.github.io/packs/advanced-loot-info.html</link>
+  <guid isPermaLink="true">https://yuvi130.github.io/packs/advanced-loot-info.html</guid>
+  <pubDate>Mon, 07 Dec 2026 00:01:28 +0000</pubDate>
+  <description>EMI/JEI/REI plugin for displaying advanced information about loot tables and villager trades</description>
+  <media:content url="https://cdn.modrinth.com/data/PEPVViac/images/7bde0c7d5728dec2576f80aa6bd29d280a902db0.png" medium="image" type="image/png" />
+  <enclosure url="https://cdn.modrinth.com/data/PEPVViac/images/7bde0c7d5728dec2576f80aa6bd29d280a902db0.png" type="image/png" length="65536" />
+</item>
+<item>
   <title>AdoraBuild: Structures - Minecraft Pack Download</title>
   <link>https://yuvi130.github.io/packs/adorabuild-structures.html</link>
   <guid isPermaLink="true">https://yuvi130.github.io/packs/adorabuild-structures.html</guid>
@@ -256,24 +274,6 @@
   <description>Makes grass and related blocks use the top texture on the sides. Works with other resource packs!</description>
   <media:content url="https://cdn.modrinth.com/data/dspVZXKP/5de0774f423d220fcd4e635b91f2bdfcb8a2b910.png" medium="image" type="image/png" />
   <enclosure url="https://cdn.modrinth.com/data/dspVZXKP/5de0774f423d220fcd4e635b91f2bdfcb8a2b910.png" type="image/png" length="65536" />
-</item>
-<item>
-  <title>Axiom - Minecraft Pack Download</title>
-  <link>https://yuvi130.github.io/packs/axiom.html</link>
-  <guid isPermaLink="true">https://yuvi130.github.io/packs/axiom.html</guid>
-  <pubDate>Fri, 04 Dec 2026 12:01:26 +0000</pubDate>
-  <description>The all-in-one tool for editing Minecraft Worlds.</description>
-  <media:content url="https://cdn.modrinth.com/data/N6n5dqoA/dd175669d5ac228dc00453d13528ad26c1f056ac.png" medium="image" type="image/png" />
-  <enclosure url="https://cdn.modrinth.com/data/N6n5dqoA/dd175669d5ac228dc00453d13528ad26c1f056ac.png" type="image/png" length="65536" />
-</item>
-<item>
-  <title>Boat Item View - Minecraft Pack Download</title>
-  <link>https://yuvi130.github.io/packs/boat-item-view.html</link>
-  <guid isPermaLink="true">https://yuvi130.github.io/packs/boat-item-view.html</guid>
-  <pubDate>Fri, 04 Dec 2026 12:01:26 +0000</pubDate>
-  <description>See your held items as you row your boat!</description>
-  <media:content url="https://cdn.modrinth.com/data/BdKIyOLe/icon.png" medium="image" type="image/png" />
-  <enclosure url="https://cdn.modrinth.com/data/BdKIyOLe/icon.png" type="image/png" length="65536" />
 </item>
 
 </channel>
