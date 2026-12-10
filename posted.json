@@ -702,5 +702,15 @@
     "hd_img": "https://cdn.modrinth.com/data/BpwWFOVM/icon.png",
     "mime": "image/png",
     "pub_date": "Mon, 07 Dec 2026 12:01:28 +0000"
+  },
+  {
+    "project_id": "e0bNACJD",
+    "slug": "serene-seasons",
+    "title": "Serene Seasons",
+    "description": "Seasons with changing colors, shifting temperatures, and more!",
+    "icon_url": "https://cdn.modrinth.com/data/e0bNACJD/f8b292ea53e0a0ea908570defddc48673d16d7d6.png",
+    "hd_img": "https://cdn.modrinth.com/data/e0bNACJD/f8b292ea53e0a0ea908570defddc48673d16d7d6.png",
+    "mime": "image/png",
+    "pub_date": "Thu, 10 Dec 2026 03:28:10 +0000"
   }
 ]
